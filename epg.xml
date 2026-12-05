@@ -3,98 +3,6 @@
   <channel id="azertv">
     <display-name lang="ru">AZTV</display-name>
   </channel>
-  <programme channel="azertv" start="20261120003000 +0400" stop="20261120011500 +0400">
-    <title lang="ru">Bədii film: (davamı)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120011500 +0400" stop="20261120020000 +0400">
-    <title lang="ru">"Hədəf"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120020000 +0400" stop="20261120024500 +0400">
-    <title lang="ru">Bədii film:</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120024500 +0400" stop="20261120040000 +0400">
-    <title lang="ru">"Hədəf"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120040000 +0400" stop="20261120043000 +0400">
-    <title lang="ru">"Döyüşçü"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120043000 +0400" stop="20261120054500 +0400">
-    <title lang="ru">Bədii film: (Az.Film)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120054500 +0400" stop="20261120061500 +0400">
-    <title lang="ru">"Meqalayihə - Azərbaycan"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120061500 +0400" stop="20261120070000 +0400">
-    <title lang="ru">"Belə-belə işlər"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120070000 +0400" stop="20261120100000 +0400">
-    <title lang="ru">Telesəhər. Musiqi-informasiya proqramı</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120100000 +0400" stop="20261120103000 +0400">
-    <title lang="ru">"Aztv xəbər"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120103000 +0400" stop="20261120120000 +0400">
-    <title lang="ru">"Günə davam"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120120000 +0400" stop="20261120130000 +0400">
-    <title lang="ru">"Belə-belə işlər"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120130000 +0400" stop="20261120140000 +0400">
-    <title lang="ru">"Hədəf"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120140000 +0400" stop="20261120143000 +0400">
-    <title lang="ru">Sənədli film:</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120143000 +0400" stop="20261120160000 +0400">
-    <title lang="ru">"Hədəf"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120160000 +0400" stop="20261120173000 +0400">
-    <title lang="ru">"Tarixin oyunu"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120173000 +0400" stop="20261120193000 +0400">
-    <title lang="ru">Bədii film: (Az.Film)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120193000 +0400" stop="20261120200000 +0400">
-    <title lang="ru">"Sözümüz imzamızdır!"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120200000 +0400" stop="20261120210000 +0400">
-    <title lang="ru">"Aztv xəbər"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120210000 +0400" stop="20261120220000 +0400">
-    <title lang="ru">"Yekun..."</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120220000 +0400" stop="20261120230000 +0400">
-    <title lang="ru">"Aztv xəbər"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261120230000 +0400" stop="20261121000000 +0400">
-    <title lang="ru">Bədii film:</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="azertv" start="20261121000000 +0400" stop="20261121003000 +0400">
-    <title lang="ru">"Aztv xəbər"</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="azertv" start="20261121003000 +0400" stop="20261121020000 +0400">
     <title lang="ru">Bədii film: (davamı)</title>
     <desc lang="ru" />
@@ -1255,73 +1163,93 @@
     <title lang="ru">"Yekun..."</title>
     <desc lang="ru" />
   </programme>
-  <programme channel="azertv" start="20261204230000 +0400" stop="20261204230100 +0400">
+  <programme channel="azertv" start="20261204230000 +0400" stop="20261205000000 +0400">
+    <title lang="ru">Bədii film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205000000 +0400" stop="20261205003000 +0400">
+    <title lang="ru">"Aztv xəbər"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205003000 +0400" stop="20261205020000 +0400">
+    <title lang="ru">Bədii film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205020000 +0400" stop="20261205024500 +0400">
+    <title lang="ru">"Hədəf"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205024500 +0400" stop="20261205044500 +0400">
+    <title lang="ru">Bədii film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205044500 +0400" stop="20261205054500 +0400">
+    <title lang="ru">"Hədəf"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205054500 +0400" stop="20261205070000 +0400">
+    <title lang="ru">Bədii film: (Az.Film)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205070000 +0400" stop="20261205080000 +0400">
+    <title lang="ru">Sənədli film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205080000 +0400" stop="20261205100000 +0400">
+    <title lang="ru">Telesəhər. Musiqi-informasiya proqramı</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205100000 +0400" stop="20261205103000 +0400">
+    <title lang="ru">"Aztv xəbər"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205103000 +0400" stop="20261205120000 +0400">
+    <title lang="ru">"Günə davam"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205120000 +0400" stop="20261205133000 +0400">
+    <title lang="ru">Bədii film: (Az.Film)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205133000 +0400" stop="20261205140000 +0400">
+    <title lang="ru">"Oralar"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205140000 +0400" stop="20261205160000 +0400">
+    <title lang="ru">Bədii film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205160000 +0400" stop="20261205163000 +0400">
+    <title lang="ru">Sənədli film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205163000 +0400" stop="20261205170000 +0400">
+    <title lang="ru">"Bərəkətli olsun"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205170000 +0400" stop="20261205183000 +0400">
+    <title lang="ru">"Görüş yeri 100 il"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205183000 +0400" stop="20261205200000 +0400">
+    <title lang="ru">Sənədli film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205200000 +0400" stop="20261205210000 +0400">
+    <title lang="ru">"Aztv xəbər"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205210000 +0400" stop="20261205230000 +0400">
+    <title lang="ru">Bədii film:</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="azertv" start="20261205230000 +0400" stop="20261205230100 +0400">
     <title lang="ru">Bədii film:</title>
     <desc lang="ru" />
   </programme>
   <channel id="xazartv">
     <display-name lang="ru">Xezer</display-name>
   </channel>
-  <programme channel="xazartv" start="20261120010000 +0400" stop="20261120061500 +0400">
-    <title lang="ru">BƏDİİ FİLM</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120061500 +0400" stop="20261120070000 +0400">
-    <title lang="ru">İMTAHAN - TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120070000 +0400" stop="20261120100000 +0400">
-    <title lang="ru">XƏBƏR ERTƏSİ - CANLI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120100000 +0400" stop="20261120123000 +0400">
-    <title lang="ru">İNCƏ SƏHƏR - CANLI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120123000 +0400" stop="20261120131500 +0400">
-    <title lang="ru">KOMEDİXANA - TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120131500 +0400" stop="20261120140000 +0400">
-    <title lang="ru">ÜMİDLƏ YAŞA - CANLI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120140000 +0400" stop="20261120142000 +0400">
-    <title lang="ru">XƏZƏR XƏBƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120142000 +0400" stop="20261120160000 +0400">
-    <title lang="ru">QONAQCANLI - CANLI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120160000 +0400" stop="20261120180000 +0400">
-    <title lang="ru">TƏSİR DAİRƏSİ - CANLI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120180000 +0400" stop="20261120182000 +0400">
-    <title lang="ru">XƏZƏR XƏBƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120182000 +0400" stop="20261120210000 +0400">
-    <title lang="ru">XƏZƏR AXŞAMI - CANLI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120210000 +0400" stop="20261120220000 +0400">
-    <title lang="ru">XƏZƏR XƏBƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120220000 +0400" stop="20261120230000 +0400">
-    <title lang="ru">SERİAL - XƏYANƏT - YENİ</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261120230000 +0400" stop="20261121000000 +0400">
-    <title lang="ru">CİNAYƏT VƏ CƏZA - TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="xazartv" start="20261121000000 +0400" stop="20261121010000 +0400">
-    <title lang="ru">ATA OCAĞI - TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="xazartv" start="20261121010000 +0400" stop="20261121061500 +0400">
     <title lang="ru">BƏDİİ FİLM</title>
     <desc lang="ru" />
@@ -2222,113 +2150,93 @@
     <title lang="ru">SERİAL - XƏYANƏT - YENİ</title>
     <desc lang="ru" />
   </programme>
-  <programme channel="xazartv" start="20261204230000 +0400" stop="20261204230100 +0400">
+  <programme channel="xazartv" start="20261204230000 +0400" stop="20261205003500 +0400">
     <title lang="ru">KONSERT - TOĞRUL ƏSƏDULLAYEV</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205003500 +0400" stop="20261205061500 +0400">
+    <title lang="ru">BƏDİİ FİLM</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205061500 +0400" stop="20261205070000 +0400">
+    <title lang="ru">İMTAHAN - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205070000 +0400" stop="20261205080000 +0400">
+    <title lang="ru">GƏZMƏYƏ VƏTƏN YAXŞI - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205080000 +0400" stop="20261205085000 +0400">
+    <title lang="ru">BİZİMKİLƏR - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205085000 +0400" stop="20261205094500 +0400">
+    <title lang="ru">KADRLAR ŞÖBƏSİ - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205094500 +0400" stop="20261205110000 +0400">
+    <title lang="ru">HƏKİMSƏN</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205110000 +0400" stop="20261205120000 +0400">
+    <title lang="ru">SERİAL - SEVİR-SEVMİR? - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205120000 +0400" stop="20261205123000 +0400">
+    <title lang="ru">KƏND HƏYATI</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205123000 +0400" stop="20261205140000 +0400">
+    <title lang="ru">BAĞ HAVASI - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205140000 +0400" stop="20261205141500 +0400">
+    <title lang="ru">XƏZƏR XƏBƏR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205141500 +0400" stop="20261205151500 +0400">
+    <title lang="ru">ŞƏRİKLİ ÇÖRƏK - YENİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205151500 +0400" stop="20261205160000 +0400">
+    <title lang="ru">BOZBASH PİCTURE - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205160000 +0400" stop="20261205170000 +0400">
+    <title lang="ru">ƏNƏNƏ BOĞÇASI - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205170000 +0400" stop="20261205180000 +0400">
+    <title lang="ru">ZARAFAT BİR YANA - TƏKRAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205180000 +0400" stop="20261205194500 +0400">
+    <title lang="ru">EVDƏKİLƏRƏ SALAM - YENİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205194500 +0400" stop="20261205200000 +0400">
+    <title lang="ru">AZƏRLOTEREYA - CANLI</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205200000 +0400" stop="20261205210000 +0400">
+    <title lang="ru">BİZİM ELTİLƏR - YENİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205210000 +0400" stop="20261205220000 +0400">
+    <title lang="ru">XƏZƏR XƏBƏR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205220000 +0400" stop="20261205231500 +0400">
+    <title lang="ru">KOMEDİXANA</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="xazartv" start="20261205231500 +0400" stop="20261205231600 +0400">
+    <title lang="ru">FƏLİDƏN DOĞRU XƏBƏR - TƏKRAR</title>
     <desc lang="ru" />
   </programme>
   <channel id="ictimaitele">
     <display-name lang="ru">ITV</display-name>
   </channel>
-  <programme channel="ictimaitele" start="20261120011500 +0400" stop="20261120024000 +0400">
-    <title lang="ru">Bədii film: "Yamakasi"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120024000 +0400" stop="20261120030500 +0400">
-    <title lang="ru">Barlı bağ</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120030500 +0400" stop="20261120033000 +0400">
-    <title lang="ru">Heç kim unudulmur, heç nə yaddan çıxmır!</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120033000 +0400" stop="20261120043000 +0400">
-    <title lang="ru">Sabaha saxlamayaq</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120043000 +0400" stop="20261120060500 +0400">
-    <title lang="ru">Serial: "Braziliya prospekti"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120060500 +0400" stop="20261120070000 +0400">
-    <title lang="ru">Serial: "Doktor Haus"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120070000 +0400" stop="20261120100000 +0400">
-    <title lang="ru">Sabahın xeyir, Azərbaycan!</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120100000 +0400" stop="20261120102500 +0400">
-    <title lang="ru">İTV Xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120102500 +0400" stop="20261120120000 +0400">
-    <title lang="ru">Serial: "Braziliya prospekti"</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120120000 +0400" stop="20261120122500 +0400">
-    <title lang="ru">İTV Xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120122500 +0400" stop="20261120140000 +0400">
-    <title lang="ru">Xəbərimiz var</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120140000 +0400" stop="20261120142500 +0400">
-    <title lang="ru">İTV Xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120142500 +0400" stop="20261120150500 +0400">
-    <title lang="ru">61! İntellektual oyun</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120150500 +0400" stop="20261120153000 +0400">
-    <title lang="ru">Din və cəmiyyət</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120153000 +0400" stop="20261120160000 +0400">
-    <title lang="ru">MAG</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120160000 +0400" stop="20261120162500 +0400">
-    <title lang="ru">İTV Xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120162500 +0400" stop="20261120180000 +0400">
-    <title lang="ru">Azərbaycan kinosu</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120180000 +0400" stop="20261120182500 +0400">
-    <title lang="ru">İTV Xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120182500 +0400" stop="20261120190500 +0400">
-    <title lang="ru">Yaddaş</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120190500 +0400" stop="20261120200000 +0400">
-    <title lang="ru">Camaat nə deyir?</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120200000 +0400" stop="20261120210000 +0400">
-    <title lang="ru">İTV Xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120210000 +0400" stop="20261120221500 +0400">
-    <title lang="ru">Əlaçı. İntellektual oyun</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120221500 +0400" stop="20261120230000 +0400">
-    <title lang="ru">Cümə axşamı</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261120230000 +0400" stop="20261121000000 +0400">
-    <title lang="ru">Pressinq</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ictimaitele" start="20261121000000 +0400" stop="20261121012500 +0400">
-    <title lang="ru">Kim zəngin olmaq istəyir? Milyonların şousu</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="ictimaitele" start="20261121012500 +0400" stop="20261121033500 +0400">
     <title lang="ru">Bədii film: "Kəpənək"</title>
     <desc lang="ru" />
@@ -3657,225 +3565,121 @@
     <title lang="ru">Cümə axşamı</title>
     <desc lang="ru" />
   </programme>
-  <programme channel="ictimaitele" start="20261204230000 +0400" stop="20261204230100 +0400">
+  <programme channel="ictimaitele" start="20261204230000 +0400" stop="20261205000000 +0400">
     <title lang="ru">Pressinq</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205000000 +0400" stop="20261205012000 +0400">
+    <title lang="ru">Kim zəngin olmaq istəyir? Milyonların şousu</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205012000 +0400" stop="20261205025000 +0400">
+    <title lang="ru">Bədii film: "Çətirlə iynə vurmaq"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205025000 +0400" stop="20261205032500 +0400">
+    <title lang="ru">Yaddaş</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205032500 +0400" stop="20261205040500 +0400">
+    <title lang="ru">Cümə axşamı</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205040500 +0400" stop="20261205043000 +0400">
+    <title lang="ru">Din və cəmiyyət</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205043000 +0400" stop="20261205060500 +0400">
+    <title lang="ru">Serial: "Braziliya prospekti"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205060500 +0400" stop="20261205070000 +0400">
+    <title lang="ru">Camaat nə deyir?</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205070000 +0400" stop="20261205075500 +0400">
+    <title lang="ru">Cizgi serialı: "Fikslər"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205075500 +0400" stop="20261205092000 +0400">
+    <title lang="ru">Animasiya filmi: "Rok Doq 3: ritm yarışı"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205092000 +0400" stop="20261205095500 +0400">
+    <title lang="ru">Cizgi serialı: "Maşa və Ayı"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205095500 +0400" stop="20261205104000 +0400">
+    <title lang="ru">7 şüşə</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205104000 +0400" stop="20261205120000 +0400">
+    <title lang="ru">Animasiya filmi: "Üç quldur və şir"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205120000 +0400" stop="20261205123000 +0400">
+    <title lang="ru">İTV Xəbər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205123000 +0400" stop="20261205130000 +0400">
+    <title lang="ru">Barlı bağ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205130000 +0400" stop="20261205133000 +0400">
+    <title lang="ru">Yeməsəm olmaz</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205133000 +0400" stop="20261205140000 +0400">
+    <title lang="ru">Bir mahnının tarixçəsi</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205140000 +0400" stop="20261205143000 +0400">
+    <title lang="ru">İTV Xəbər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205143000 +0400" stop="20261205153000 +0400">
+    <title lang="ru">Ustad dərsi</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205153000 +0400" stop="20261205172000 +0400">
+    <title lang="ru">Bədii film: "Çətirlə iynə vurmaq"</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205172000 +0400" stop="20261205180000 +0400">
+    <title lang="ru">61! İntellektual oyun</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205180000 +0400" stop="20261205182500 +0400">
+    <title lang="ru">İTV Xəbər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205182500 +0400" stop="20261205200000 +0400">
+    <title lang="ru">Ötən günlər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205200000 +0400" stop="20261205203000 +0400">
+    <title lang="ru">İTV Xəbər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205203000 +0400" stop="20261205220000 +0400">
+    <title lang="ru">Kim zəngin olmaq istəyir? Milyonların şousu</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205220000 +0400" stop="20261205223000 +0400">
+    <title lang="ru">Muzunqu</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205223000 +0400" stop="20261205231500 +0400">
+    <title lang="ru">Yeraltı</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ictimaitele" start="20261205231500 +0400" stop="20261205231600 +0400">
+    <title lang="ru">Bədii film: "Rokki 3"</title>
     <desc lang="ru" />
   </programme>
   <channel id="bakutv">
     <display-name lang="ru">Baku TV</display-name>
   </channel>
-  <programme channel="bakutv" start="20261203000000 +0400" stop="20261203005900 +0400">
-    <title lang="ru">24 SAAT</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203005900 +0400" stop="20261203010000 +0400">
-    <title lang="ru">ANONS</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203010000 +0400" stop="20261203015800 +0400">
-    <title lang="ru">AKTUAL GÜNDƏM (təkrar)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203015800 +0400" stop="20261203020000 +0400">
-    <title lang="ru">ANONS</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203020000 +0400" stop="20261203025700 +0400">
-    <title lang="ru">XƏBƏR 18:00 TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203025700 +0400" stop="20261203030000 +0400">
-    <title lang="ru">ANONS</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203030000 +0400" stop="20261203035900 +0400">
-    <title lang="ru">AKTUAL GÜNDƏM (təkrar)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203035900 +0400" stop="20261203040000 +0400">
-    <title lang="ru">ANONS</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203040000 +0400" stop="20261203045900 +0400">
-    <title lang="ru">XƏBƏR 20:00 TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203045900 +0400" stop="20261203050000 +0400">
-    <title lang="ru">ANONS</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203050000 +0400" stop="20261203055700 +0400">
-    <title lang="ru">24 SAAT TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203055700 +0400" stop="20261203060000 +0400">
-    <title lang="ru">NECƏ OLMALIDIR?</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203060000 +0400" stop="20261203065800 +0400">
-    <title lang="ru">XƏBƏR 21:00 TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203065800 +0400" stop="20261203070000 +0400">
-    <title lang="ru">ANONS</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203070000 +0400" stop="20261203070300 +0400">
-    <title lang="ru">DÖVLƏT HİMNİ</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203070300 +0400" stop="20261203075800 +0400">
-    <title lang="ru">XƏBƏR 21:00 TƏKRAR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203075800 +0400" stop="20261203080000 +0400">
-    <title lang="ru">HAVA</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203080000 +0400" stop="20261203085800 +0400">
-    <title lang="ru">YENİ BİR SƏHƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203085800 +0400" stop="20261203090000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203090000 +0400" stop="20261203095800 +0400">
-    <title lang="ru">YENİ BİR SƏHƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203095800 +0400" stop="20261203100000 +0400">
-    <title lang="ru">HAVA</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203100000 +0400" stop="20261203105900 +0400">
-    <title lang="ru">XƏBƏR 10:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203105900 +0400" stop="20261203110000 +0400">
-    <title lang="ru">HAVA</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203110000 +0400" stop="20261203115700 +0400">
-    <title lang="ru">XƏBƏR 11:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203115700 +0400" stop="20261203120000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203120000 +0400" stop="20261203125800 +0400">
-    <title lang="ru">XƏBƏR 12:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203125800 +0400" stop="20261203130000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203130000 +0400" stop="20261203135700 +0400">
-    <title lang="ru">XƏBƏR 13:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203135700 +0400" stop="20261203140000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203140000 +0400" stop="20261203145600 +0400">
-    <title lang="ru">AKTUAL GÜNDƏM</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203145600 +0400" stop="20261203150000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203150000 +0400" stop="20261203155100 +0400">
-    <title lang="ru">XƏBƏR 15:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203155100 +0400" stop="20261203155600 +0400">
-    <title lang="ru">İDMAN</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203155600 +0400" stop="20261203155800 +0400">
-    <title lang="ru">HAVA</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203155800 +0400" stop="20261203160000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203160000 +0400" stop="20261203165700 +0400">
-    <title lang="ru">XƏBƏR 16:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203165700 +0400" stop="20261203170000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203170000 +0400" stop="20261203175700 +0400">
-    <title lang="ru">XƏBƏR 17:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203175700 +0400" stop="20261203180000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203180000 +0400" stop="20261203185500 +0400">
-    <title lang="ru">XƏBƏR 18:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203185500 +0400" stop="20261203190000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203190000 +0400" stop="20261203195700 +0400">
-    <title lang="ru">AKTUAL GÜNDƏM</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203195700 +0400" stop="20261203200000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203200000 +0400" stop="20261203204900 +0400">
-    <title lang="ru">XƏBƏR 20:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203204900 +0400" stop="20261203205400 +0400">
-    <title lang="ru">İDMAN</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203205400 +0400" stop="20261203205600 +0400">
-    <title lang="ru">HAVA</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203205600 +0400" stop="20261203210000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203210000 +0400" stop="20261203215600 +0400">
-    <title lang="ru">XƏBƏR 21:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203215600 +0400" stop="20261203220000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203220000 +0400" stop="20261203225700 +0400">
-    <title lang="ru">XƏBƏR 22:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203225700 +0400" stop="20261203230000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203230000 +0400" stop="20261203235600 +0400">
-    <title lang="ru">XƏBƏR 23:00</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="bakutv" start="20261203235600 +0400" stop="20261203000000 +0400">
-    <title lang="ru">REKLAM BLOKU</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="bakutv" start="20261204000000 +0400" stop="20261204005900 +0400">
     <title lang="ru">24 SAAT</title>
     <desc lang="ru" />
@@ -4563,82 +4367,6 @@
   <channel id="idmantele">
     <display-name lang="ru">Idman</display-name>
   </channel>
-  <programme channel="idmantele" start="20261120020000 +0400" stop="20261120030000 +0400">
-    <title lang="ru">Kotv klassik</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120030000 +0400" stop="20261120050000 +0400">
-    <title lang="ru">Futbol.İspaniya çempionatı</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120050000 +0400" stop="20261120060000 +0400">
-    <title lang="ru">Sağ qalmaq</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120060000 +0400" stop="20261120070000 +0400">
-    <title lang="ru">ÇL klassik oyunlar</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120070000 +0400" stop="20261120083000 +0400">
-    <title lang="ru">Üzgüçülük.Dünya kuboku</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120083000 +0400" stop="20261120100000 +0400">
-    <title lang="ru">İdman Səhər (canlı)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120100000 +0400" stop="20261120103000 +0400">
-    <title lang="ru">Təhlükəli əyləncə</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120103000 +0400" stop="20261120110000 +0400">
-    <title lang="ru">Top 10</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120110000 +0400" stop="20261120113000 +0400">
-    <title lang="ru">Qol çək</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120113000 +0400" stop="20261120120000 +0400">
-    <title lang="ru">İdman xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120120000 +0400" stop="20261120140000 +0400">
-    <title lang="ru">Peşəkar Çövkən Liqası (canlı)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120140000 +0400" stop="20261120160000 +0400">
-    <title lang="ru">Futbol.İspaniya çempionatı</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120160000 +0400" stop="20261120163000 +0400">
-    <title lang="ru">İdman xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120163000 +0400" stop="20261120183000 +0400">
-    <title lang="ru">Basketbol.FİBA</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120183000 +0400" stop="20261120190000 +0400">
-    <title lang="ru">İdman xəbər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120190000 +0400" stop="20261120210000 +0400">
-    <title lang="ru">Futbol.Azərbaycan Premyer Liqası Sumqayıt – Sabah (canlı)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120210000 +0400" stop="20261120213000 +0400">
-    <title lang="ru">S/F.”Drift kraliçası”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120213000 +0400" stop="20261120233000 +0400">
-    <title lang="ru">Basketbol.Avroliqa Anadolu Efes – Asvel (canlı)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="idmantele" start="20261120233000 +0400" stop="20261121013000 +0400">
-    <title lang="ru">Futbol.Almaniya çempionatı Bayern M – Köln (canlı)</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="idmantele" start="20261121013000 +0400" stop="20261121030000 +0400">
     <title lang="ru">Bədii film.”Əsl Rokki”</title>
     <desc lang="ru" />
@@ -5795,8 +5523,84 @@
     <title lang="ru">Monster Avtomobil Şousu</title>
     <desc lang="ru" />
   </programme>
-  <programme channel="idmantele" start="20261204233000 +0400" stop="20261204233100 +0400">
+  <programme channel="idmantele" start="20261204233000 +0400" stop="20261205013000 +0400">
     <title lang="ru">Futbol.Almaniya çempionatı Bayern M – Paderborn (canlı)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205013000 +0400" stop="20261205022000 +0400">
+    <title lang="ru">Kotv klassik</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205022000 +0400" stop="20261205040000 +0400">
+    <title lang="ru">Basketbol.Avroliqa</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205040000 +0400" stop="20261205060000 +0400">
+    <title lang="ru">Futbol.İngiltərə çempionatı</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205060000 +0400" stop="20261205070000 +0400">
+    <title lang="ru">Sağ qalmaq</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205070000 +0400" stop="20261205090000 +0400">
+    <title lang="ru">Formula 1.Meksika qran prisi final</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205090000 +0400" stop="20261205110000 +0400">
+    <title lang="ru">Futbol.Almaniya çempionatı Bayern M – Paderborn</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205110000 +0400" stop="20261205113000 +0400">
+    <title lang="ru">Sərhəd tanımayanlar</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205113000 +0400" stop="20261205120000 +0400">
+    <title lang="ru">Sport Şef</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205120000 +0400" stop="20261205123000 +0400">
+    <title lang="ru">İdman xəbər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205123000 +0400" stop="20261205130000 +0400">
+    <title lang="ru">Təhlükəli əyləncə</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205130000 +0400" stop="20261205140000 +0400">
+    <title lang="ru">Atçılıq.Konkur</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205140000 +0400" stop="20261205160000 +0400">
+    <title lang="ru">Basketbol.Azərbaycan çempionatı Neftçi – Naxçıvan (canlı)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205160000 +0400" stop="20261205163000 +0400">
+    <title lang="ru">İdman xəbər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205163000 +0400" stop="20261205183000 +0400">
+    <title lang="ru">Futbol.İngiltərə çempionatı Çelsi - Liverpul (canlı)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205183000 +0400" stop="20261205190000 +0400">
+    <title lang="ru">Sportmiks</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205190000 +0400" stop="20261205210000 +0400">
+    <title lang="ru">Futbol.İngiltərə çempionatı Mançester Y - Koventri (canlı)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205210000 +0400" stop="20261205213000 +0400">
+    <title lang="ru">S/F.”Drift kraliçası”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205213000 +0400" stop="20261205233000 +0400">
+    <title lang="ru">Futbol.Almaniya çempionatı Ayntraxt - Verder (canlı)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="idmantele" start="20261205233000 +0400" stop="20261205233100 +0400">
+    <title lang="ru">Monster Avtomobil Şousu</title>
     <desc lang="ru" />
   </programme>
   <channel id="arb">
@@ -5808,150 +5612,6 @@
   <channel id="medeniyyettele">
     <display-name lang="ru">Medaniyyet</display-name>
   </channel>
-  <programme channel="medeniyyettele" start="20261120020000 +0400" stop="20261120023000 +0400">
-    <title lang="ru">“AKUSTİK”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120023000 +0400" stop="20261120030000 +0400">
-    <title lang="ru">SƏNƏDLİ FİLM “KAİNATIN SİRLƏRİ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120030000 +0400" stop="20261120040000 +0400">
-    <title lang="ru">KONSERT PROQRAMI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120040000 +0400" stop="20261120043000 +0400">
-    <title lang="ru">“XARIBÜLBÜL”FESTİVALI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120043000 +0400" stop="20261120050000 +0400">
-    <title lang="ru">“BİZ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120050000 +0400" stop="20261120054500 +0400">
-    <title lang="ru">“BAŞQA SÖHBƏT”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120054500 +0400" stop="20261120060000 +0400">
-    <title lang="ru">“QİRAƏTÇİ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120060000 +0400" stop="20261120063000 +0400">
-    <title lang="ru">“ƏSLİNDƏ BİZ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120063000 +0400" stop="20261120065500 +0400">
-    <title lang="ru">KLİPLƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120065500 +0400" stop="20261120070000 +0400">
-    <title lang="ru">HİMN</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120070000 +0400" stop="20261120074000 +0400">
-    <title lang="ru">“ZƏHƏR SEVDASI” TÜTÜN</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120074000 +0400" stop="20261120080000 +0400">
-    <title lang="ru">“SİZİN ÜÇÜN NƏ İFA EDƏK?”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120080000 +0400" stop="20261120100000 +0400">
-    <title lang="ru">“SƏHƏRÇAĞI”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120100000 +0400" stop="20261120103000 +0400">
-    <title lang="ru">“OXUYUR VƏTƏN” AĞDAM</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120103000 +0400" stop="20261120110000 +0400">
-    <title lang="ru">“MOLLA NƏSRƏDDİN”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120110000 +0400" stop="20261120113000 +0400">
-    <title lang="ru">KLİPLƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120113000 +0400" stop="20261120123000 +0400">
-    <title lang="ru">“DİRİLƏN ADAM” SERİAL. 33-CÜ BÖLÜM</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120123000 +0400" stop="20261120130000 +0400">
-    <title lang="ru">“AD LİBİTUM”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120130000 +0400" stop="20261120133000 +0400">
-    <title lang="ru">“VƏTƏNİN SƏSİ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120133000 +0400" stop="20261120140000 +0400">
-    <title lang="ru">“QİRAƏTÇİ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120140000 +0400" stop="20261120143000 +0400">
-    <title lang="ru">MƏDƏNIYYƏT XƏBƏRLƏRI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120143000 +0400" stop="20261120160000 +0400">
-    <title lang="ru">KONSERT PROQRAMI.</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120160000 +0400" stop="20261120163000 +0400">
-    <title lang="ru">“AKUSTİK”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120163000 +0400" stop="20261120170000 +0400">
-    <title lang="ru">“SƏNƏT NAĞILI”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120170000 +0400" stop="20261120173000 +0400">
-    <title lang="ru">KLİPLƏR</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120173000 +0400" stop="20261120180000 +0400">
-    <title lang="ru">“ƏSLİNDƏ BİZ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120180000 +0400" stop="20261120182500 +0400">
-    <title lang="ru">SƏMA, DƏNİZ, MUSİQİ</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120182500 +0400" stop="20261120190000 +0400">
-    <title lang="ru">“BİZ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120190000 +0400" stop="20261120200000 +0400">
-    <title lang="ru">“ZAMAN SÜKANI”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120200000 +0400" stop="20261120203500 +0400">
-    <title lang="ru">MƏDƏNIYYƏT XƏBƏRLƏRI</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120203500 +0400" stop="20261120210000 +0400">
-    <title lang="ru">“NAĞIL VAXTI”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120210000 +0400" stop="20261120214500 +0400">
-    <title lang="ru">“AKUSTİK”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120214500 +0400" stop="20261120220000 +0400">
-    <title lang="ru">“QİRAƏTÇİ”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120220000 +0400" stop="20261120230000 +0400">
-    <title lang="ru">“DİRİLƏN ADAM” SERİAL. 34-CÜ BÖLÜM</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261120230000 +0400" stop="20261121000000 +0400">
-    <title lang="ru">KONSERT PROQRAMI.</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="medeniyyettele" start="20261121000000 +0400" stop="20261121015000 +0400">
-    <title lang="ru">İSPANİYA LA LİQASI “ATLETİK B”-“ESPANYOL”</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="medeniyyettele" start="20261121015000 +0400" stop="20261121020000 +0400">
     <title lang="ru">“QİRAƏTÇİ”</title>
     <desc lang="ru" />
@@ -7772,8 +7432,148 @@
     <title lang="ru">“DİRİLƏN ADAM” SERİAL. 44-CÜ BÖLÜM</title>
     <desc lang="ru" />
   </programme>
-  <programme channel="medeniyyettele" start="20261204230000 +0400" stop="20261204230100 +0400">
+  <programme channel="medeniyyettele" start="20261204230000 +0400" stop="20261205000000 +0400">
     <title lang="ru">KONSERT PROQRAMI.</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205000000 +0400" stop="20261205023000 +0400">
+    <title lang="ru">BƏDİİ FİLM. “BACARIRSAN, TUT MƏNİ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205023000 +0400" stop="20261205040000 +0400">
+    <title lang="ru">CAZ MUSİQİSİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205040000 +0400" stop="20261205042500 +0400">
+    <title lang="ru">“BİZ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205042500 +0400" stop="20261205050000 +0400">
+    <title lang="ru">“ZƏHƏR SEVDASI”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205050000 +0400" stop="20261205053000 +0400">
+    <title lang="ru">“VƏTƏNİN SƏSİ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205053000 +0400" stop="20261205060000 +0400">
+    <title lang="ru">“ƏSLİNDƏ BİZ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205060000 +0400" stop="20261205064000 +0400">
+    <title lang="ru">“ZAMAN SÜKANI”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205064000 +0400" stop="20261205065500 +0400">
+    <title lang="ru">KLİPLƏR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205065500 +0400" stop="20261205070000 +0400">
+    <title lang="ru">HİMN</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205070000 +0400" stop="20261205080000 +0400">
+    <title lang="ru">SƏNƏDLİ FİLM “ELMİ BAXIŞ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205080000 +0400" stop="20261205083000 +0400">
+    <title lang="ru">“SƏNƏT NAĞILI”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205083000 +0400" stop="20261205090000 +0400">
+    <title lang="ru">“ŞUŞADA MUSİQİ GÜNLƏRİ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205090000 +0400" stop="20261205100000 +0400">
+    <title lang="ru">SƏNƏDLİ FİLM “QUŞ GÖZÜ İLƏ DÜNYA”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205100000 +0400" stop="20261205103000 +0400">
+    <title lang="ru">“UĞUR DÜSTURU”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205103000 +0400" stop="20261205110000 +0400">
+    <title lang="ru">“MOLLA NƏSRƏDDİN”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205110000 +0400" stop="20261205114000 +0400">
+    <title lang="ru">“KLİPLƏR”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205114000 +0400" stop="20261205115000 +0400">
+    <title lang="ru">“TELEVLOG”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205115000 +0400" stop="20261205120000 +0400">
+    <title lang="ru">ANONSLAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205120000 +0400" stop="20261205130000 +0400">
+    <title lang="ru">KONSERT PROQRAMI</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205130000 +0400" stop="20261205140000 +0400">
+    <title lang="ru">“GÜN KİMİ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205140000 +0400" stop="20261205143000 +0400">
+    <title lang="ru">“MƏNİMLƏ RƏQS ET”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205143000 +0400" stop="20261205150000 +0400">
+    <title lang="ru">“ZAMANSIZ MUSİQİ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205150000 +0400" stop="20261205153000 +0400">
+    <title lang="ru">“BİZ QAYITDIQ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205153000 +0400" stop="20261205170000 +0400">
+    <title lang="ru">KONSERT PROQRAMI</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205170000 +0400" stop="20261205173000 +0400">
+    <title lang="ru">SƏNƏDLİ FİLM “ŞİRVANŞAHLAR”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205173000 +0400" stop="20261205180000 +0400">
+    <title lang="ru">“ƏSLİNDƏ BİZ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205180000 +0400" stop="20261205182500 +0400">
+    <title lang="ru">SƏMA, DƏNİZ, MUSİQİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205182500 +0400" stop="20261205190000 +0400">
+    <title lang="ru">“BİZ”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205190000 +0400" stop="20261205193000 +0400">
+    <title lang="ru">“DİYAR- DİYAR”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205193000 +0400" stop="20261205195000 +0400">
+    <title lang="ru">“TOP-10”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205195000 +0400" stop="20261205200000 +0400">
+    <title lang="ru">ANONSLAR</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205200000 +0400" stop="20261205203000 +0400">
+    <title lang="ru">MƏDƏNİYYƏT XƏBƏRLƏRİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205203000 +0400" stop="20261205210000 +0400">
+    <title lang="ru">MUSİQİ DƏQİQƏLƏRİ</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205210000 +0400" stop="20261205220000 +0400">
+    <title lang="ru">“1-Cİ ŞOU”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="medeniyyettele" start="20261205220000 +0400" stop="20261205220100 +0400">
+    <title lang="ru">KONSERT PROQRAMI</title>
     <desc lang="ru" />
   </programme>
   <channel id="space">
@@ -9520,118 +9320,6 @@
   <channel id="ntv">
     <display-name lang="ru">NXTV</display-name>
   </channel>
-  <programme channel="ntv" start="20261120075500 +0400" stop="20261120080000 +0400">
-    <title lang="ru">Azərbaycan Respublikasının Dövlət Himni</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120080000 +0400" stop="20261120100000 +0400">
-    <title lang="ru">NTV səhər (CANLI)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120100000 +0400" stop="20261120103000 +0400">
-    <title lang="ru">Televiziya filmi: “Qazançı qalası”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120103000 +0400" stop="20261120110000 +0400">
-    <title lang="ru">Misraların işığında</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120110000 +0400" stop="20261120111500 +0400">
-    <title lang="ru">Xəbərlər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120111500 +0400" stop="20261120114500 +0400">
-    <title lang="ru">Sənətində yaşayan rəssam</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120114500 +0400" stop="20261120122000 +0400">
-    <title lang="ru">Beynəlxalq Muğam Mərkəzi solistlərinin konserti</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120122000 +0400" stop="20261120130000 +0400">
-    <title lang="ru">Orada bir şəhər var: Ağdam</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120130000 +0400" stop="20261120131500 +0400">
-    <title lang="ru">Xəbərlər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120131500 +0400" stop="20261120140000 +0400">
-    <title lang="ru">13-cü qonaq</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120140000 +0400" stop="20261120143500 +0400">
-    <title lang="ru">Televiziya filmi: “Nisgil”</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120143500 +0400" stop="20261120150000 +0400">
-    <title lang="ru">İmza</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120150000 +0400" stop="20261120151500 +0400">
-    <title lang="ru">Xəbərlər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120151500 +0400" stop="20261120160000 +0400">
-    <title lang="ru">Qara Dərviş - “Sən günəşsən” konserti</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120160000 +0400" stop="20261120170000 +0400">
-    <title lang="ru">Danışmaq vaxtıdır</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120170000 +0400" stop="20261120171500 +0400">
-    <title lang="ru">Xəbərlər (İngilis dilində)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120171500 +0400" stop="20261120180000 +0400">
-    <title lang="ru">Aktual ekran (CANLI)</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120180000 +0400" stop="20261120183000 +0400">
-    <title lang="ru">Əngəlsiz</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120183000 +0400" stop="20261120190000 +0400">
-    <title lang="ru">Unutmağa qoyma məni</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120190000 +0400" stop="20261120194000 +0400">
-    <title lang="ru">Xəbərlər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120194000 +0400" stop="20261120200000 +0400">
-    <title lang="ru">Nənəmgil</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120200000 +0400" stop="20261120202000 +0400">
-    <title lang="ru">Aktual ekran</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120202000 +0400" stop="20261120204000 +0400">
-    <title lang="ru">Nənəmgil</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120204000 +0400" stop="20261120213000 +0400">
-    <title lang="ru">Dayanacaq</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120213000 +0400" stop="20261120220000 +0400">
-    <title lang="ru">Mədəni ritm</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120220000 +0400" stop="20261120223000 +0400">
-    <title lang="ru">Xəbərlər</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120223000 +0400" stop="20261120231000 +0400">
-    <title lang="ru">Mikroskop altında</title>
-    <desc lang="ru" />
-  </programme>
-  <programme channel="ntv" start="20261120231000 +0400" stop="20261121075500 +0400">
-    <title lang="ru">Salim Ozan</title>
-    <desc lang="ru" />
-  </programme>
   <programme channel="ntv" start="20261121075500 +0400" stop="20261121080000 +0400">
     <title lang="ru">Azərbaycan Respublikasının Dövlət Himni</title>
     <desc lang="ru" />
@@ -11236,8 +10924,128 @@
     <title lang="ru">Televiziya filmi: “Gerçək tarixin izi ilə: Kükü”</title>
     <desc lang="ru" />
   </programme>
-  <programme channel="ntv" start="20261204235000 +0400" stop="20261204235100 +0400">
+  <programme channel="ntv" start="20261204235000 +0400" stop="20261205075500 +0400">
     <title lang="ru">Ömür qatarı</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205075500 +0400" stop="20261205080000 +0400">
+    <title lang="ru">Azərbaycan Respublikasının Dövlət Himni</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205080000 +0400" stop="20261205090000 +0400">
+    <title lang="ru">“Nuhçıxan” Xalq Çalğı Alətləri Ansamblının konserti</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205090000 +0400" stop="20261205100000 +0400">
+    <title lang="ru">Qonaq ol</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205100000 +0400" stop="20261205110000 +0400">
+    <title lang="ru">İlqar Səmədov: “İki qardaş” Naxçıvan Dövlət Uşaq Teatrının tamaşası</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205110000 +0400" stop="20261205111000 +0400">
+    <title lang="ru">Xəbərlər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205111000 +0400" stop="20261205114500 +0400">
+    <title lang="ru">Konsert: Bu qala, bizim qala...</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205114500 +0400" stop="20261205120000 +0400">
+    <title lang="ru">Televiziya filmi: “Naxçıvan plovu”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205120000 +0400" stop="20261205124500 +0400">
+    <title lang="ru">Zərif saat</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205124500 +0400" stop="20261205130000 +0400">
+    <title lang="ru">Televiziya filmi: “Batabat dörd fəsildə”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205130000 +0400" stop="20261205131500 +0400">
+    <title lang="ru">Xəbərlər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205131500 +0400" stop="20261205134500 +0400">
+    <title lang="ru">Sağlam yaşa</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205134500 +0400" stop="20261205143000 +0400">
+    <title lang="ru">Vətən uğrunda</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205143000 +0400" stop="20261205150000 +0400">
+    <title lang="ru">Çağdaş Azərbaycan gənci</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205150000 +0400" stop="20261205151500 +0400">
+    <title lang="ru">Xəbərlər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205151500 +0400" stop="20261205154500 +0400">
+    <title lang="ru">Müəllimlik nümunəsi</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205154500 +0400" stop="20261205160000 +0400">
+    <title lang="ru">Nənəmgil</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205160000 +0400" stop="20261205170000 +0400">
+    <title lang="ru">“Qarabağ” muğam qrupunun konserti</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205170000 +0400" stop="20261205171000 +0400">
+    <title lang="ru">Xəbərlər (Rus dilində)</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205171000 +0400" stop="20261205180000 +0400">
+    <title lang="ru">Bədii televiziya filmi: “Talaq”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205180000 +0400" stop="20261205183000 +0400">
+    <title lang="ru">Mədəni ritm</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205183000 +0400" stop="20261205190000 +0400">
+    <title lang="ru">Media+</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205190000 +0400" stop="20261205194000 +0400">
+    <title lang="ru">Xəbərlər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205194000 +0400" stop="20261205203000 +0400">
+    <title lang="ru">Sənədli televiziya filmi: “Hüseyn Cavid-əbədi şölələnən nurlu günəş”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205203000 +0400" stop="20261205204000 +0400">
+    <title lang="ru">Bu bizik</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205204000 +0400" stop="20261205213000 +0400">
+    <title lang="ru">Konsert: Oxuyur Əhsən Əhmədov</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205213000 +0400" stop="20261205220000 +0400">
+    <title lang="ru">Dayanacaq</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205220000 +0400" stop="20261205223000 +0400">
+    <title lang="ru">Xəbərlər</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205223000 +0400" stop="20261205230000 +0400">
+    <title lang="ru">İşinin adamı</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205230000 +0400" stop="20261205231500 +0400">
+    <title lang="ru">Televiziya filmi: “Yusif Küseyir oğlu türbəsi”</title>
+    <desc lang="ru" />
+  </programme>
+  <programme channel="ntv" start="20261205231500 +0400" stop="20261205231600 +0400">
+    <title lang="ru">Azərbaycan Respublikasının Əməkdar artisti Elman Əliyevin 65 illik yubileyinə həsr olunmuş konsert</title>
     <desc lang="ru" />
   </programme>
   <channel id="qafkaz">
