@@ -2,7 +2,7 @@
 <tv generator-info-name="TVPlus_TR_EPG">
   <channel id="TRT1.tr">
     <display-name>TRT1</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202510/20251030/58/0915123165535eb88428_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202510/20251030/58/0915123165535eb88428_op_0_XL.webp" />
   </channel>
   <programme channel="TRT1.tr" start="20261216011500 +0400" stop="20261216033500 +0400">
     <title lang="tr">Taşacak Bu Deniz</title>
@@ -86,7 +86,7 @@ Xate, bir sabah Aziz Veysel'i başkanlık görevine uğurlarken kötü bir sürp
   </programme>
   <channel id="KANALD.tr">
     <display-name>KANAL D</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/87/0937065579965eb8f42a_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/87/0937065579965eb8f42a_op_0_XL.webp" />
   </channel>
   <programme channel="KANALD.tr" start="20261216030000 +0400" stop="20261216050000 +0400">
     <title lang="tr">Gelinim Mutfakta</title>
@@ -140,7 +140,7 @@ Xate, bir sabah Aziz Veysel'i başkanlık görevine uğurlarken kötü bir sürp
   </programme>
   <channel id="STARTV.tr">
     <display-name>STAR TV</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202612/20261202/99/202303192775e87ecbc8_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202612/20261202/99/202303192775e87ecbc8_op_0_XL.webp" />
   </channel>
   <programme channel="STARTV.tr" start="20261216011500 +0400" stop="20261216040000 +0400">
     <title lang="tr">Sevdiğim Sensin</title>
@@ -218,7 +218,7 @@ Bir telefon uygulamasıyla tanışan ve tek ortak noktaları gidecekleri istikam
   </programme>
   <channel id="ATV.tr">
     <display-name>ATV</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/71/0916028009315eb88428_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/71/0916028009315eb88428_op_0_XL.webp" />
   </channel>
   <programme channel="ATV.tr" start="20261216012000 +0400" stop="20261216040000 +0400">
     <title lang="tr">Altı Üstü İstanbul</title>
@@ -272,19 +272,14 @@ Adana'nın varlıklı ve köklü ailelerinden birinin oğlu olan Kenan için Ley
     <desc lang="tr">Gün içinde yaşanan gelişmeler ve gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor. Program konuklarıyla gündemdeki olayların analizi yapılıyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme channel="ATV.tr" start="20261216210000 +0400" stop="20261217002000 +0400">
+  <programme channel="ATV.tr" start="20261216210000 +0400" stop="20261217012000 +0400">
     <title lang="tr">Var Mısın Yok Musun</title>
     <desc lang="tr">Türkiye'nin dört bir yanından gelen 22 yarışmacı büyük ödül olan 5 milyonu kazanabilmek için bankaya karşı yarışıyor. Banka her turun sonunda yarışmacıların kutusunu satın alabilmek için bir teklifte bulunuyor. Kutular açıldıkça yarışmacıların alması gereken risk daha da büyüyor. Yarışmada şans kadar strateji de çok önemli...</desc>
     <category lang="tr">Yarışma</category>
   </programme>
-  <programme channel="ATV.tr" start="20261217002000 +0400" stop="20261217032000 +0400">
-    <title lang="tr">Güneşin Doğduğu Yer</title>
-    <desc lang="tr">Leyla'nın evlilikten vazgeçmesi herkeste şaşkınlık yaratırken Hanzade'nin kocasını kaybetme korkusu yeniden alevlenir. Apo Ağa'ya karşı yeni hamlelerde bulunan Kenan ise bir yandan kendi duygularıyla mücadele eder. Hanzade'nin Kenan için yaptığı fedakarlık kocasını derinden etkilerken Atahanlı'larda tepki uyandırır. Zeki'yi tekrar yanına çeken Celadet ise yeni planlar kurmaya başlar. Büyük bir çıkmazın içinde kalan Gül şaşırtıcı bir karar alır.</desc>
-    <category lang="tr">Dizi</category>
-  </programme>
   <channel id="SHOWTV.tr">
     <display-name>SHOW TV</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/96/0948464043915eb9542c_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/96/0948464043915eb9542c_op_0_XL.webp" />
   </channel>
   <programme channel="SHOWTV.tr" start="20261216011500 +0400" stop="20261216040000 +0400">
     <title lang="tr">Sevdan Bir Ateş</title>
@@ -344,7 +339,7 @@ Psikolog Devin ve Aslan’ın yolları işte bu yolculukta kesişir. Devin de k�
   </programme>
   <channel id="NOW.tr">
     <display-name>NOW</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/82/0947057422345eb7f426_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/82/0947057422345eb7f426_op_0_XL.webp" />
   </channel>
   <programme channel="NOW.tr" start="20261216033000 +0400" stop="20261216054500 +0400">
     <title lang="tr">Şevkat Yerimdar</title>
@@ -408,7 +403,7 @@ Ada'nın gerçek babasını öğrenmesiyle birlikte aynı evde yaşamalarının 
   </programme>
   <channel id="TV8.tr">
     <display-name>TV8</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/98/1026575965175eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/98/1026575965175eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="TV8.tr" start="20261216011500 +0400" stop="20261216021500 +0400">
     <title lang="tr">Survivor 2027 Seçmeler</title>
@@ -474,15 +469,176 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
   </programme>
   <channel id="360.tr">
     <display-name>360</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/45/0909261639285eb88428_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/45/0909261639285eb88428_op_0_XL.webp" />
   </channel>
+  <programme channel="360.tr" start="20261216014500 +0400" stop="20261216030000 +0400">
+    <title lang="tr">Ben Bilirim</title>
+    <desc lang="tr">Stüdyodaki yarışmacılar ve ekran başındaki seyirciler farklı kategorilerle ilgili soruları yanıtlamaya çalışıyor. Siz de 'Ben Bilirim' diyorsanız, bu yarışma size göre...</desc>
+    <category lang="tr">Yarışma</category>
+  </programme>
+  <programme channel="360.tr" start="20261216030000 +0400" stop="20261216043000 +0400">
+    <title lang="tr">Sarmaşık Gülleri</title>
+    <desc lang="tr">Gülseren'in babası, karısının ölümü üzerine Ümran ile evlenir. Ümran ve kızı, Gülseren'e kötü davranır onun hatıralarıyla dolu köşkü satıp villaya taşınırlar. Köşkü alan Necip, Gülseren'in hatıra defterini bulur ve çektiği sıkıntıları öğrenir.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216043000 +0400" stop="20261216060000 +0400">
+    <title lang="tr">Kuşçu</title>
+    <desc lang="tr">Hayatını kuş kafesi yaparak geçiren bir adam, günün birinde ailesini yitirir. Ailesinden geriye sadece küçük oğlu kalan adam, bu olaydan sonra insanlardan kaçacak ve kendini alkole verecektir.
+
+Ailesinden hatıra kalan biricik oğlu ile kuşlar, bu yalnız adamın, kötü hayatı karşısında tek tesellisi olacaktır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216060000 +0400" stop="20261216063000 +0400">
+    <title lang="tr">Ataman İle Devr-i Alem</title>
+    <desc lang="tr">Paris'in Eyfel'i, İtalya'nın Pissa Kulesi, Venedik'in gondolları... Farklı bir soluk, farklı bir macera Ataman Erkul'un gözünden dünya turuna ne dersiniz? Eğer siz de keyifli bir dünya turuna çıkmak isterseniz, Ataman ile Devri Alem 360'ta...</desc>
+    <category lang="tr">Gezi &amp; Seyahat</category>
+  </programme>
+  <programme channel="360.tr" start="20261216063000 +0400" stop="20261216064500 +0400">
+    <title lang="tr">Lezzet Peşinde</title>
+    <desc lang="tr">Lezzet Peşinde, muhteşem tatların ve lezzet sırlarının yanı sıra, işin ustalarının hayat hikayeleri ve başarı serüvenleriyle ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="360.tr" start="20261216064500 +0400" stop="20261216080000 +0400">
+    <title lang="tr">Sarmaşık Gülleri</title>
+    <desc lang="tr">Gülseren'in babası, karısının ölümü üzerine Ümran ile evlenir. Ümran ve kızı, Gülseren'e kötü davranır onun hatıralarıyla dolu köşkü satıp villaya taşınırlar. Köşkü alan Necip, Gülseren'in hatıra defterini bulur ve çektiği sıkıntıları öğrenir.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216080000 +0400" stop="20261216094500 +0400">
+    <title lang="tr">Cambazhane Gülü: Fadime</title>
+    <desc lang="tr">Cevriye’nin çadır tiyatrosunda cambazlık ve şarkıcılık yapan Fadik’in, mütevazı ve mutlu bir hayatı vardır. Bir gün tiyatroyu izlemeye gelen Memo, gidecek yeri olmadığı için süpürgeci olarak çadır tiyatrosuna katılır. Bu arada Fadik ile Memo arasında bir yakınlaşma başlar. Bu durum yanlış anlaşılınca, Memo çadırı terk etmek zorunda kalır. Fadik, bir gün vitrinde 'Cambazhane Gülü Fadik' isimli bir kitap görür ve peşine düşerek, Memo’yu bulmayı ümit eder. Ancak onu büyük bir sürpriz beklemektedir.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216094500 +0400" stop="20261216114500 +0400">
+    <title lang="tr">Zamanı Geldi</title>
+    <desc lang="tr">Ekin Olcayto ve Tayyar Işıksaçan'ın sunumuyla Türkiye'den ve dünyadan en güncel başlıklar, sosyal medyada konuşulanlar, dikkat çeken gelişmeler ve hayata dair merak edilen tüm detaylar 360'ta.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme channel="360.tr" start="20261216114500 +0400" stop="20261216133000 +0400">
+    <title lang="tr">Leyla İle Mecnun</title>
+    <desc lang="tr">Amca çocukları olan Ali ile Leyla, birbirlerine küçük yaştan beri aşıktır. Genç aşıklar, birbirlerine bağlılık yemini ederler.
+
+Babaları, beyliğin selameti için obaları ayırma kararı alır. Küçük kardeş, ülkeyi terk etmeye zorlanınca göç eder. Ali ile Leyla, ayrılsalar da yıllar boyunca ne birbirlerini, ne de bağlılık yeminlerini unuturlar. Gönlüne düşen aşk ateşi Ali’yi mecnun gibi çöllerde dolaşmaya iter.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216133000 +0400" stop="20261216150000 +0400">
+    <title lang="tr">Seksenler</title>
+    <desc lang="tr">Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com'u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... 
+
+Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları ve misket dolu torbaları ilk defa bu dizide görüyor.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="360.tr" start="20261216150000 +0400" stop="20261216164500 +0400">
+    <title lang="tr">Vukuat Var</title>
+    <desc lang="tr">Güllü, ailesiyle Çukurova'dan büyük şehre göç eder. Üvey babası ve üvey ağabeyi birleşip, onu istemediği zengin bir adamla evlendirmeye çalışır. Adamla evlenmemek için direnen Güllü, çaresiz kalır. Ancak bir süre sonra şehirli ve zengin bir adama gönlünü kaptırır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216164500 +0400" stop="20261216183000 +0400">
+    <title lang="tr">Cambazhane Gülü: Fadime</title>
+    <desc lang="tr">Cevriye’nin çadır tiyatrosunda cambazlık ve şarkıcılık yapan Fadik’in, mütevazı ve mutlu bir hayatı vardır. Bir gün tiyatroyu izlemeye gelen Memo, gidecek yeri olmadığı için süpürgeci olarak çadır tiyatrosuna katılır. Bu arada Fadik ile Memo arasında bir yakınlaşma başlar. Bu durum yanlış anlaşılınca, Memo çadırı terk etmek zorunda kalır. Fadik, bir gün vitrinde 'Cambazhane Gülü Fadik' isimli bir kitap görür ve peşine düşerek, Memo’yu bulmayı ümit eder. Ancak onu büyük bir sürpriz beklemektedir.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261216183000 +0400" stop="20261216200000 +0400">
+    <title lang="tr">Seksenler</title>
+    <desc lang="tr">Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com'u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... 
+
+Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları ve misket dolu torbaları ilk defa bu dizide görüyor.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="360.tr" start="20261216200000 +0400" stop="20261216220000 +0400">
+    <title lang="tr">Ben Bilirim</title>
+    <desc lang="tr">Stüdyodaki yarışmacılar ve ekran başındaki seyirciler farklı kategorilerle ilgili soruları yanıtlamaya çalışıyor. Siz de 'Ben Bilirim' diyorsanız, bu yarışma size göre...</desc>
+    <category lang="tr">Yarışma</category>
+  </programme>
+  <programme channel="360.tr" start="20261216220000 +0400" stop="20261217000000 +0400">
+    <title lang="tr">Kara Murat Fatih'in Fedaisi</title>
+    <desc lang="tr">Eflak hükümdarı Ferecious Vlad, Türk köylerine baskınlar yapmakta, Fatih’in askerlerini tuzağa düşürüp vahşice öldürmektedir. İleride Kazıklı Voyvoda namıyla anılacak olan Vlad’a haddini bildirmek üzere Fatih, Hamza Paşa’yı görevlendirir. Türk akıncılarını tuzağa düşüren Kazıklı Voyvoda akıncıların çoğunu esir alır. Ağabeyi de tutsaklar arasında olan Kara Murat efendisine ihanete zorlanır. Ve Osmanlı sarayına ajan olarak gönderilir.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="360.tr" start="20261217000000 +0400" stop="20261217014500 +0400">
+    <title lang="tr">Leyla İle Mecnun</title>
+    <desc lang="tr">Amca çocukları olan Ali ile Leyla, birbirlerine küçük yaştan beri aşıktır. Genç aşıklar, birbirlerine bağlılık yemini ederler.
+
+Babaları, beyliğin selameti için obaları ayırma kararı alır. Küçük kardeş, ülkeyi terk etmeye zorlanınca göç eder. Ali ile Leyla, ayrılsalar da yıllar boyunca ne birbirlerini, ne de bağlılık yeminlerini unuturlar. Gönlüne düşen aşk ateşi Ali’yi mecnun gibi çöllerde dolaşmaya iter.</desc>
+    <category lang="tr">Film</category>
+  </programme>
   <channel id="A2.tr">
     <display-name>A2</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/1/0914264009815eb8f42a_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/1/0914264009815eb8f42a_op_0_XL.webp" />
   </channel>
+  <programme channel="A2.tr" start="20261216020000 +0400" stop="20261216040000 +0400">
+    <title lang="tr">Elveda Rumeli</title>
+    <desc lang="tr">Balkan şehri Manastır'ın bir köyünde yaşayan sütçü Ramiz; karısı Fatma, yetişkin üç kızı ve iki tekne kazıntısıyla birlikte oldukça küçük bir evde oturmaktadır. Çevresinde şakacı ve hazır cevap biri olarak tanınan Ramiz, ailenin yönetimini tamamen karısı Fatma'ya bırakmıştır. Fatma Hanım'ın tek derdi ise yetişkin ve güzel kızlarının mutluluğudur.
+
+Birkaç yıl içinde kızlar yuvadan tek tek uçmaya başlar. Bu arada Balkan şehirlerindeki kaynama ve kargaşa büyük bir savaşın patlak vereceğinin habercisidir. Ramiz'in köyünde yaklaşık 500 yıl boyunca Arnavutlar, Makedonlar ve Türkler kardeşçe yaşamışlardır. Ancak kısa süre içinde bu köyde de insanlar birbirlerine düşmanca ve kuşkulu gözlerle bakmaya başlar.
+
+Savaş çıktığında köyde yaşayan herkesi üzen gelişmeler yaşanır. Türkler zorunlu göçe tabi tutulur. Ramiz ve ailesi de bu olaylardan nasibini alır.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216040000 +0400" stop="20261216060000 +0400">
+    <title lang="tr">Sıla</title>
+    <desc lang="tr">Güneydoğu'da filizlenen zor bir aşkın öyküsü... Kanun tanımaz töre ve töreye karşı gelen bir aşk... Sıla, on üç yaşındayken ailesinden koparılıp, İstanbul'daki çocuksuz bir aileye verilir. Ancak yıllar sonra yüzünü bile hatırlayamadığı ağabeyinin hayatını kurtarmak için berdel olarak, aşiret reisi Boran'la evlendirilir. Sıla, artık büyük bir evde hapiste gibidir.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216060000 +0400" stop="20261216080000 +0400">
+    <title lang="tr">Canım Ailem</title>
+    <desc lang="tr">Samim, kırk beş yaşına kadar hayatta hiçbir sorumluluk almamıştır. Kız kardeşi ve eniştesini trafik kazasında kaybedince, üç yeğeniyle baş başa kalır. Yerleşik bir hayata geçmek zorunda kalan Samim, yıllar sonra, terk edip gittiği nişanlısıyla aynı mahallede oturmaya başlar.  
+
+Onun gemiden arkadaşı olan Ali ise günlerce kendini terk eden Ahsen’in izini sürmüş, sonunda genç kızın İstanbul’a geldiğini öğrenmiştir. Daha sonra İstanbul’a gelen Ali, bir tek kişiyi tanıyordur: Samim...  
+
+Bir yandan aşık olduğu Seyhan, bir yandan peşini bırakmayan ilk aşkı Ahsen... Ali'nin bütün yaşamı karma karışık hale gelmiştir. Üstelik, iki aşk arasında bildiği her şeyi de unutmaya başlamıştır.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216080000 +0400" stop="20261216100000 +0400">
+    <title lang="tr">Kertenkele</title>
+    <desc lang="tr">Zekası ve sıra dışı yetenekleri sayesinde İstanbul polisi tarafından bir türlü ele geçirilemeyen profesyonel hırsız Kertenkele'nin 'Hayatın yalan olsa da aşkın gerçek olsun' dedirten hikayesi...
+
+Mesleki hayatını takıntılı bir şekilde Kertenkele’yi yakalamaya adayan komiser Ünsal’ın tüm çabalarına rağmen Kertenkele izini kaybettirmenin bir yolunu hep bulmuştur.
+
+Kertenkele sıfır din bilgisi ile imamlık yapmaya çalışırken karşısına gayrimenkul kralı Ekrem Bey’in güzeller güzeli torunu Zehra çıkar.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216100000 +0400" stop="20261216121500 +0400">
+    <title lang="tr">Selena</title>
+    <desc lang="tr">Selin, Leyla ve Nazlı anne ve babalarını trafik kazasında yitirdikten sonra amcalarının yanına sığınırlar. Ancak onun huysuz karısı Aslı ve Aslı'nın önceki evliliğinden olan kızı Kıvılcım tarafından sürekli eziyet görürler. Kızlar dünyada yapayalnız kaldıklarını zannederler ama aslında dünyanın kaderini değiştirecek ve kötü Hades'e karşı savaşacak Selena'yı Ütopya gezegeninden çağıracak sırra sahiptirler.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216121500 +0400" stop="20261216140000 +0400">
+    <title lang="tr">Bez Bebek</title>
+    <desc lang="tr">Oyuncaklar ülkesinde yaşayan bez bebek Nana, 100. yaş gününde herkesi şaşırtarak, gerçek bir insan olmayı diler. Nana, insan olup eski sahibi Makbule'nin yanına gitmek ister çünkü Makbule zor durumdadır. 
+
+Yakışıklı ve başarılı bir iş adamı olan Hakan’a ve onun iki sevimli çocuğuna bakıcılık yapmakta olan Makbule, ailenin ayrılmaz bir ferdi olmuştur. Hakan'la evlenmek isteyen Simge'nin tek derdi ise Makbule'yi huzurevine yollamaktır. Bu yüzden tuzaklar kurmaya da başlamıştır.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216140000 +0400" stop="20261216160000 +0400">
+    <title lang="tr">Kırgın Çiçekler</title>
+    <desc lang="tr">Eylül, Songül, Cemre, Kader ve Meral... Onlar dağılan yuvaların kırgın çiçekleri... Aynı yetimhanede kalan ve aynı okulda okuyan kızlar, yaşadıkları her olayda birbirlerine kenetlenmektedir. Zor zamanlarında onlara Feride ve Toprak öğretmenleri yardım ellerini uzatır.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216160000 +0400" stop="20261216183000 +0400">
+    <title lang="tr">Selena</title>
+    <desc lang="tr">Selin, Leyla ve Nazlı anne ve babalarını trafik kazasında yitirdikten sonra amcalarının yanına sığınırlar. Ancak onun huysuz karısı Aslı ve Aslı'nın önceki evliliğinden olan kızı Kıvılcım tarafından sürekli eziyet görürler. Kızlar dünyada yapayalnız kaldıklarını zannederler ama aslında dünyanın kaderini değiştirecek ve kötü Hades'e karşı savaşacak Selena'yı Ütopya gezegeninden çağıracak sırra sahiptirler.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216183000 +0400" stop="20261216204500 +0400">
+    <title lang="tr">Kardeşlerim</title>
+    <desc lang="tr">Hayatın karşılarına çıkardığı tüm sorunların üstesinden birlikte gelmeye çalışan, her şeye rağmen kopmayıp, birbirlerinden güç alan kardeşlerin hikayesi...</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216204500 +0400" stop="20261216234500 +0400">
+    <title lang="tr">Bir Zamanlar Çukurova</title>
+    <desc lang="tr">Çukurova'da aşkın, intikamın, kavganın ve rekabetin öyküsü konu ediliyor.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="A2.tr" start="20261216234500 +0400" stop="20261217020000 +0400">
+    <title lang="tr">Adanalı</title>
+    <desc lang="tr">İstanbul’da kapkaç, soygun, kaçakçılık ve dolandırıcılık gibi adi suçlar günlük hayatın bir parçası olmuştur. İstanbul’u kurtarmak için İzmir'de sürgünde bulunan Komiser Adanalı'yı geri çağırmaktan başka çare kalmaz.
+
+Maraz Ali ise İstanbul’un en büyük suç çetesinin lideridir. Dışarıdan bakıldığında, bir araba yıkama yerinin mütevazi sahibidir. Ama gerçekte, şehirde dönen her türlü hırsızlık, kapkaç ve soygun olaylarının büyük bölümününde onun parmağı vardır. Bugüne kadar hiç kimse Maraz Ali’yi içeri tıkabilecek bir ipucu yakalayamamıştır. Bakalım, Adanalı bu konuda ne kadar başarılı olabilecek?</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
   <channel id="TLC.tr">
     <display-name>TLC</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/19/1012439745095eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/19/1012439745095eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="TLC.tr" start="20261216010500 +0400" stop="20261216030000 +0400">
     <title lang="tr">Yüce Adalet</title>
@@ -524,9 +680,109 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
     <desc lang="tr">Potansiyel ev sahipleri, Akdeniz sahil şeridi boyunca hayal ettikleri evleri ararlar. İspanya'daki tatil villalarından Yunanistan'da ömür boyu yaşayacakları evlere kadar.</desc>
     <category lang="tr">Yaşam</category>
   </programme>
+  <programme channel="TLC.tr" start="20261216070000 +0400" stop="20261216073000 +0400">
+    <title lang="tr">Emlak Avcıları</title>
+    <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216073000 +0400" stop="20261216080000 +0400">
+    <title lang="tr">Emlak Avcıları</title>
+    <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216080000 +0400" stop="20261216083000 +0400">
+    <title lang="tr">Emlak Avcıları</title>
+    <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216083000 +0400" stop="20261216090000 +0400">
+    <title lang="tr">Emlak Avcıları</title>
+    <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216090000 +0400" stop="20261216093000 +0400">
+    <title lang="tr">Rüya Gibi Evler</title>
+    <desc lang="tr">Bir emlakçı, Christina'ya satması için bir ev gösteriyor ama satış kolay olmayabilir çünkü ev hem bir havaalanına hem de bir okula yakın. Fiyat da düşük. Risk almaya değecek mi?</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216093000 +0400" stop="20261216100000 +0400">
+    <title lang="tr">Rüya Gibi Evler</title>
+    <desc lang="tr">Tarek ile Christina, çabuk satılması gereken bir ev buluyorlar - nakit para, kontrol falan da yok. Ancak evde halen bir kiracı oturduğu için bu iş bir felakete dönebilir.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216100000 +0400" stop="20261216103000 +0400">
+    <title lang="tr">Rüya Gibi Evler</title>
+    <desc lang="tr">Christina ile Tarek, inanılmayacak kadar cazip bir ev buluyorlar. Ama sık sık karşılaştıkları gibi, ev katalogda gösterilen potansiyeline pek uymuyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216103000 +0400" stop="20261216113000 +0400">
+    <title lang="tr">Ağır Kardeşler</title>
+    <desc lang="tr">Tammy, kaybettiği tüm kiloları geri aldığını öğrendikten sonra kendini kötü hisseder. Amy ise anne olma konusunda heyecanlıdır ancak Tammy için endişelenmektedir.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216113000 +0400" stop="20261216123000 +0400">
+    <title lang="tr">İhtişamlı Düğünüm</title>
+    <desc lang="tr">Aşkı arayan dört çingene genç, yılın en büyük balosuna hazırlanmaktadır. Hepsi, ideallerinin çingene prensesini bulabilecek mi?</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216123000 +0400" stop="20261216133000 +0400">
+    <title lang="tr">Johnston Ailesi</title>
+    <desc lang="tr">Aile eğlenceli bir hafta sonu için Bavyera tarzı bir dağ kasabasına gider. Aile macerayı yeniden yaşamak için evine kendi zipline hattını kurar.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216133000 +0400" stop="20261216143000 +0400">
+    <title lang="tr">100 Günde Rüya Ev</title>
+    <desc lang="tr">Bir çift, bebeklerini yetiştirecekleri mükemmel bir ev arıyor. Mika evin mutfak tasarımı üzerinde çalışırken Brian şantiyede yaşanan bir görünmez kaza ile ilgileniyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216143000 +0400" stop="20261216153000 +0400">
+    <title lang="tr">100 Günde Rüya Ev</title>
+    <desc lang="tr">Brian ve Mika, son 10 yıl içerisinde altı farklı evde yaşamış dört kişilik bir ailenin nihayet kök salabilecekleri rüya gibi bir ev inşa etmesine yardım ediyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216153000 +0400" stop="20261216163000 +0400">
+    <title lang="tr">100 Günde Rüya Ev</title>
+    <desc lang="tr">Brian ve Mika Kleinschmidt'ten oluşan Floridalı karı-koca ekibi, 100 günden kısa sürede mükemmel evi inşa etmeleri için müşterilerine yardım ediyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216163000 +0400" stop="20261216183000 +0400">
+    <title lang="tr">Evliliğe 90 Gün</title>
+    <desc lang="tr">Mallorie evlilik sözleşmesiyle Rasit'i üzer. Josh flört konusunda Catie'yle yüzleşir. Annabelle, Shea'nın gece hayatını eleştirir. Paula pişman olur.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216183000 +0400" stop="20261216190000 +0400">
+    <title lang="tr">Emlak Avcıları Amerika</title>
+    <desc lang="tr">Emlakçı bir çift San Antonio'da ev arar. Partnerlerden biri karakteri olan küçük bir yer isterken diğeri yeni inşa edilmiş ferah bir ev ister.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216190000 +0400" stop="20261216193000 +0400">
+    <title lang="tr">Emlak Avcıları Amerika</title>
+    <desc lang="tr">Yeni taşındığı Sonoma, California'da ilk evini almaya hazırlanan bir kadın büyük bir kır evi istese de arkadaşı şehir merkezindeki bir evin daha uygun olacağını düşünür.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216193000 +0400" stop="20261216203000 +0400">
+    <title lang="tr">Hayalimdeki Ev</title>
+    <desc lang="tr">Chip ve Joanna Gaines yıkık dökük evleri alıp insanların hayallerindeki evlere dönüştürüyorlar. Bu şekilde tüm semti canlandırıyorlar.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216203000 +0400" stop="20261216222500 +0400">
+    <title lang="tr">Riskli Yatırım</title>
+    <desc lang="tr">Acımasız bir gangstere borçlanan dört üniversite arkadaşı borçlarını ödemek için rakip bir gangsterin ailesinden birini kaçırmak zorunda kalır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261216222500 +0400" stop="20261217002000 +0400">
+    <title lang="tr">Alien Predator'e Karşı 2</title>
+    <desc lang="tr">Uzun zamandır birbirine düşman olan iki uzaylı ırk Dünya'da çatışmaya girince Gunnison, Colorado sakinleri çapraz ateş arasında kalır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TLC.tr" start="20261217002000 +0400" stop="20261217021500 +0400">
+    <title lang="tr">Riskli Yatırım</title>
+    <desc lang="tr">Acımasız bir gangstere borçlanan dört üniversite arkadaşı borçlarını ödemek için rakip bir gangsterin ailesinden birini kaçırmak zorunda kalır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
   <channel id="TV2.tr">
     <display-name>TV2</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202512/20251231/11/2216507637295eb9b42e_op_0_XL.png" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202512/20251231/11/2216507637295eb9b42e_op_0_XL.png" />
   </channel>
   <programme channel="TV2.tr" start="20261216023000 +0400" stop="20261216033000 +0400">
     <title lang="tr">Kelime Oyunu</title>
@@ -599,7 +855,7 @@ Ali ise zengin bir ailenin oğludur. Öğretmenlik eğitimi alan Ali, Kınalı K
   </programme>
   <channel id="KANAL7.tr">
     <display-name>KANAL 7</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/7/2112241317575eb7f426_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/7/2112241317575eb7f426_op_0_XL.webp" />
   </channel>
   <programme channel="KANAL7.tr" start="20261216014500 +0400" stop="20261216024500 +0400">
     <title lang="tr">Esaret</title>
@@ -663,7 +919,7 @@ Ali ise zengin bir ailenin oğludur. Öğretmenlik eğitimi alan Ali, Kınalı K
   </programme>
   <channel id="BEYAZTV.tr">
     <display-name>BEYAZ TV</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/53/2113355458665eb9b42e_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/53/2113355458665eb9b42e_op_0_XL.webp" />
   </channel>
   <programme channel="BEYAZTV.tr" start="20261216020000 +0400" stop="20261216044500 +0400">
     <title lang="tr">Dünya Savaşı Z</title>
@@ -737,7 +993,7 @@ Ali ise zengin bir ailenin oğludur. Öğretmenlik eğitimi alan Ali, Kınalı K
   </programme>
   <channel id="TV100.tr">
     <display-name>TV100</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/2/2114544793695eb8f42a_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/2/2114544793695eb8f42a_op_0_XL.webp" />
   </channel>
   <programme channel="TV100.tr" start="20261216010000 +0400" stop="20261216020000 +0400">
     <title lang="tr">Gece Haberi</title>
@@ -759,21 +1015,397 @@ Ali ise zengin bir ailenin oğludur. Öğretmenlik eğitimi alan Ali, Kınalı K
     <desc lang="tr">Dün yaşanan gelişmelere ve bugünün önemli haberlerine yer veriliyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
+  <programme channel="TV100.tr" start="20261216070000 +0400" stop="20261216110000 +0400">
+    <title lang="tr">Mesut Yar ile Gün Uyanıyor</title>
+    <desc lang="tr">Ülke ve dünya gündeminden önemli başlıkların yer aldığı program, Mesut Yar'ın özgün tarzı ve izleyicinin interaktif katılımıyla sabah haberlerine farklı bir bakış açısı getiriyor. 
+ 
+Siyasetin, insanın ve sokağın nabzını tutan program; canlı bağlantılar, özel haberler ve seçkin konuklar ile izleyiciyi dinamik bir güne hazırlıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme channel="TV100.tr" start="20261216110000 +0400" stop="20261216140000 +0400">
+    <title lang="tr">Günün Rotası</title>
+    <desc lang="tr">Harika Ertunç, günün ve gündemin etkili olaylarını konuklarıyla sizler için yorumluyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme channel="TV100.tr" start="20261216140000 +0400" stop="20261216170000 +0400">
+    <title lang="tr">Haberde Gün Ortası</title>
+    <desc lang="tr">Türkiye'de ve dünyada yaşanan önemli gelişmeler, son dakika haberleri ve canlı bağlantılarla ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme channel="TV100.tr" start="20261216170000 +0400" stop="20261216193000 +0400">
+    <title lang="tr">Başlıklar</title>
+    <desc lang="tr">Günün öne çıkan başlıkları değerlendiriliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme channel="TV100.tr" start="20261216193000 +0400" stop="20261216210000 +0400">
+    <title lang="tr">Ana Haber Bülteni</title>
+    <desc lang="tr">Türkiye'den ve dünyadan siyasi, ekonomik ve sosyal gelişmelerin yer aldığı Ana Haber Bülteni ekranlara geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme channel="TV100.tr" start="20261216210000 +0400" stop="20261217010000 +0400">
+    <title lang="tr">Buket Aydın ile Doğrudan</title>
+    <desc lang="tr">Buket Aydın ve konukları güncel bütün konuları doğrudan ekranlarınıza getiriyor.</desc>
+    <category lang="tr">Tartışma</category>
+  </programme>
   <channel id="DMAX.tr">
     <display-name>DMAX</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/14/0929073243795eb9542c_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/14/0929073243795eb9542c_op_0_XL.webp" />
   </channel>
+  <programme channel="DMAX.tr" start="20261216012500 +0400" stop="20261216022500 +0400">
+    <title lang="tr">Amerika Kerestecileri</title>
+    <desc lang="tr">Kışlar, Pelletier'ler için hareket zamanıdır. Ekipler sıkı mücadele eder ancak üç sürücü kaza yapar.  Allen zam almaya ihtiyacı olduğunu düşünür ama Jeff buna katılmaz.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216022500 +0400" stop="20261216032000 +0400">
+    <title lang="tr">Doğanın Sınırlarında</title>
+    <desc lang="tr">Hayatta kalma eğitimine güvenen Wang Yibo, Birutu Tepesi'nde gün doğumunu izlemek için Moğolistan'ın derinliklerindeki Badain Jaran Çölü'ne gider.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216032000 +0400" stop="20261216040500 +0400">
+    <title lang="tr">Müzedeki Gizem</title>
+    <desc lang="tr">Don Wildman bir ay istasyonu tamirini, Nazilere karşı savaşan iki kız kardeşi ve mucizevi bir malzemeyi inceliyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216040500 +0400" stop="20261216045000 +0400">
+    <title lang="tr">Müzedeki Gizem</title>
+    <desc lang="tr">Don Wildman tüyler ürperten bir Alaska gizemini, turist eğitmenlerini ve müzikli atışmaları inceliyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216045000 +0400" stop="20261216053500 +0400">
+    <title lang="tr">Unutulmuş Hazineler: Klasik Arabalar</title>
+    <desc lang="tr">Henry ve Fuzz, Morris Minor'lara ve eski mopetlere hayran kalırlar. Tarihi Oxford gezisi öncesi eski bir Austin Mini'yi tamir edebilecekler mi?</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216053500 +0400" stop="20261216061500 +0400">
+    <title lang="tr">Alaska'nın Mimarları</title>
+    <desc lang="tr">İki inşaatçı bora rüzgârları ve yağmurla mücadele ederse üçüncü şantiyede keyifli anlar yaşanıyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216061500 +0400" stop="20261216063500 +0400">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Gündelik eşyaların yakın plana alındığı bu programda fotoğrafların, kaynak elektrodlarının ve elektrikli kemanların nasıl yapıldığını izliyoruz.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216063500 +0400" stop="20261216070000 +0400">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Daha fazla gündelik eşya yakın plana alınırken, cam şişelerin, vargel testerelerin ve kalecilerin kullandığı maskelerin nasıl yapıldığını öğreniyoruz.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216070000 +0400" stop="20261216072900 +0400">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Daha fazla gündelik eşya yakın plana alınırken, hokey sopalarının, dondurulmuş yiyeceklerin, flaş ışıklarının ve boya fırçalarının nasıl yapıldığını öğreniyoruz.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216072900 +0400" stop="20261216075800 +0400">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Daha fazla gündelik eşya yakın plana alınırken, elektrikle giden araçlarda kullanılan enerji akülerinin ve konserve kutularının nasıl yapıldığını öğreniyoruz.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216075800 +0400" stop="20261216085700 +0400">
+    <title lang="tr">Tamirat Tadilat: Rüya Arabalar</title>
+    <desc lang="tr">Mike ve Elvis marangoz Simon'ı hayallerindeki BMW Z4'e kavuşturmaya çalışıyor. Bütçesi 1.500 paunt ile sınırlı olan Simon bugüne dek gördükleri en kötü motoru kullanıyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216085700 +0400" stop="20261216092400 +0400">
+    <title lang="tr">Bagaj Savaşları</title>
+    <desc lang="tr">Alıcılar Georgia'ya dönüyor ama bu sefer müzayede çatışmalarını Atlanta'dan ticaret şehrine taşıyorlar. Sanat eserleri ve ikonik reklam parçaları satışa sunuluyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216092400 +0400" stop="20261216095200 +0400">
+    <title lang="tr">Bagaj Savaşları</title>
+    <desc lang="tr">İlginç parçalar alıcıları kozlarını paylaşmak üzere bir kez daha Nashville'e getiriyor. Bu parçalar arasında bir kutu dolusu plaka da bulunuyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216095200 +0400" stop="20261216101900 +0400">
+    <title lang="tr">Depo Savaşları: Teksas</title>
+    <desc lang="tr">Teksas'taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216101900 +0400" stop="20261216104700 +0400">
+    <title lang="tr">Depo Savaşları: Teksas</title>
+    <desc lang="tr">Teksas'taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216104700 +0400" stop="20261216111600 +0400">
+    <title lang="tr">Ev Taşıma Operasyonu</title>
+    <desc lang="tr">Evleri bir yerden diğerine taşıma konusunda uzman olan çılgın marangozlar, mühendisler ve kamyoncuların maceraları.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216111600 +0400" stop="20261216114600 +0400">
+    <title lang="tr">Ev Taşıma Operasyonu</title>
+    <desc lang="tr">Evleri bir yerden diğerine taşıma konusunda uzman olan çılgın marangozlar, mühendisler ve kamyoncuların maceraları.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216114600 +0400" stop="20261216124500 +0400">
+    <title lang="tr">Alaska Hava Yolları</title>
+    <desc lang="tr">Doug, eriyen bir uçak pistine iniş yaparken limitlerini test ediyor, John Kapsner isi kayıp kar araçlarını bulmya çalışıyor. Bu arada Iditarod köpek kızağı yarışı başlıyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216124500 +0400" stop="20261216144300 +0400">
+    <title lang="tr">Kırsalda Yaşamak Zor</title>
+    <desc lang="tr">Issızlığın derinliklerine taşınan ailelerin birçok yeni bilgi edinmesi gerekiyor. Yerleşkelerini korumak ve en kötüye hazırlanmak için hayatta kalma uzmanlarından yardım alıyorlar.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216144300 +0400" stop="20261216154200 +0400">
+    <title lang="tr">Hurda Avcıları</title>
+    <desc lang="tr">Drew, Sherborne'da nadir bulunan bir çift konsol masası alır. Ardından, İngiltere'nin son damla çekiçli demir ocağını ziyaret eder.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216154200 +0400" stop="20261216164100 +0400">
+    <title lang="tr">Hurda Avcıları</title>
+    <desc lang="tr">Drew, Viki'yi favori av bölgesine götürür. Değerli parçaların peşinde tozlu bir depoya, seçkin bir mezata ve güzel bir kır evine giderler.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216164100 +0400" stop="20261216170800 +0400">
+    <title lang="tr">Antika Avcıları</title>
+    <desc lang="tr">Ton ve Allen, zorlu ve iddialı bisikletçilerden oluşan bir grupla tanışacakları Nashville'e gider. 37 mm'lik bir tank savar ve bir kovboy rodeo eğeri bulurlar.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216170800 +0400" stop="20261216173600 +0400">
+    <title lang="tr">Antika Avcıları</title>
+    <desc lang="tr">Big Sis kötü haberler getirdiğinde ekip bir açık arttırmadaki karnaval eşyaları nedeniyle Carolyn'le tartışır. Ayrıca Ton ve Allen Amerika yerlilerine ait bir savaş baltası bulur.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216173600 +0400" stop="20261216183500 +0400">
+    <title lang="tr">Tamirat Tadilat</title>
+    <desc lang="tr">Çocuklar ilk Honda'sını alır ama ucuz bir S2000 bulmak çok zordur. Mike, şimdiden 4 bin paundluk masraf edilmiş bir araba bulur, peki buna pişman olacak mı?</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216183500 +0400" stop="20261216193500 +0400">
+    <title lang="tr">Tamirat Tadilat</title>
+    <desc lang="tr">Mike, benzersiz bir yüksek güçlü araba almak için İtalya'ya gider ama İngiltere'ye geri döndüğünde Edd bu aracın geniş çaplı bir tamire ihtiyaç duyduğunu anlar. Kar edebilirler mi?</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216193500 +0400" stop="20261216200200 +0400">
+    <title lang="tr">Depo Savaşları: Teksas</title>
+    <desc lang="tr">Teksas'taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216200200 +0400" stop="20261216203000 +0400">
+    <title lang="tr">Depo Savaşları: Teksas</title>
+    <desc lang="tr">Teksas'taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216203000 +0400" stop="20261216223000 +0400">
+    <title lang="tr">Altın Peşinde</title>
+    <desc lang="tr">Rick, sezonun son altınını Vegas Valley'de çıkarır. Parker, kış bastırmadan hedefini tutturmak için yeni bir kazıya girişir.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216223000 +0400" stop="20261216233000 +0400">
+    <title lang="tr">Altın Peşinde: Köpüklü Sular Özel Bölüm</title>
+    <desc lang="tr">Madenciler akıl almaz bir kayıpla sarsılsa da altına ulaşma kararlılıkları onları hayatlarının en büyük keşfine götürür.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261216233000 +0400" stop="20261217003000 +0400">
+    <title lang="tr">Yürüyen Evler</title>
+    <desc lang="tr">Andy Ellis zorlukların en büyüğüne kafa tutarak evlerini ülkenin diğer ucuna taşıyan gözü kara Yeni Zelandalıları takip ediyor.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme channel="DMAX.tr" start="20261217003000 +0400" stop="20261217013000 +0400">
+    <title lang="tr">Kırsalda Yaşamak Zor</title>
+    <desc lang="tr">Misty'nin Kauai'deki çiftliği sel tehlikesiyle karşı karşıya kalınca Raneyler araziyi korumak için ada tekniklerini Alaska gücüyle birleştirir.</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
   <channel id="TV85.tr">
     <display-name>TV8,5</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/45/1027323438155eb9b42e_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/45/1027323438155eb9b42e_op_0_XL.webp" />
   </channel>
+  <programme channel="TV85.tr" start="20261216011500 +0400" stop="20261216021500 +0400">
+    <title lang="tr">En İyi Nakavtlar</title>
+    <desc lang="tr">Türk sporcuların boksta ve kick bokstaki önemli mücadeleleri ve unutulmaz nakavtları ekrana geliyor.</desc>
+    <category lang="tr">Spor</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216021500 +0400" stop="20261216041500 +0400">
+    <title lang="tr">Çarkıfelek</title>
+    <desc lang="tr">Büyük sürprizler ve ödülleri ile eğlence dolu anlar yaşatan Çarkıfelek, Cem Davran'ın sunumuyla ekrana geliyor.</desc>
+    <category lang="tr">Yarışma</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216041500 +0400" stop="20261216061500 +0400">
+    <title lang="tr">Canım Annem</title>
+    <desc lang="tr">Zeynep, tehlikeli bir kalp rahatsızlığı olan güzeller güzeli bir kızdır. Hastalığı yüzünden annesi Cemre'nin bir araba kazasında öldüğünü ona söylemezler. Bunun yerine babası Murat, Zeynep kalp ameliyatı olacak yaşa gelene kadar, annesi Cemre’nin yerine geçecek bir benzerini tutar.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216061500 +0400" stop="20261216073000 +0400">
+    <title lang="tr">Oynat Bakalım</title>
+    <desc lang="tr">Furkan Dede’nin sunduğu programda birbirinden ilginç, komik ve sosyal medyada tıklanma rekoru kıran videolar ekrana geliyor. İzlemesi keyifli ve bol bol güleceğiniz videoları hem izleyip hem de bilmediğiniz şeyleri öğrenmek isterseniz bu programı kaçırmayın...</desc>
+    <category lang="tr">Eğlence</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216073000 +0400" stop="20261216091500 +0400">
+    <title lang="tr">8X8</title>
+    <desc lang="tr">Yeşilçam, müzik, magazin ve spora dair en özel ve unutulmaz görüntüler izleyici ile buluşuyor. Her bölümde farklı görüntülerin yer aldığı programda sekiz konu ve sekizden geri sayım...</desc>
+    <category lang="tr">Eğlence</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216091500 +0400" stop="20261216110000 +0400">
+    <title lang="tr">Bizimkiler</title>
+    <desc lang="tr">Bir apartmanda oturan, yöneticisinden kapıcısına kadar, yedi farklı ailenin gündelik yaşamı ve birbirleriyle ilişkileri komik bir dille aktarılıyor. Aksi yönetici Sabri Bey, kurnaz kapıcı Cafer, sarhoş Cemil, Şair Cenap, iş adamı Şükrü Bey, doktor Türkan ve Alman Ulviye... Bu apartmanda kavga, didişme ve komedi eksik olmuyor.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216110000 +0400" stop="20261216124500 +0400">
+    <title lang="tr">Cevap Ver Türkiye</title>
+    <desc lang="tr">Heyecan dolu yarışma programında yarışmacılar iki takım halinde sorulara cevap verirken hem zamanla yarışacak hem de tüm Türkiye'nin bu sorulara ne cevap verdiğini tahmin etmeye çalışacak.</desc>
+    <category lang="tr">Yarışma</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216124500 +0400" stop="20261216141500 +0400">
+    <title lang="tr">Oynat Bakalım</title>
+    <desc lang="tr">Furkan Dede’nin sunduğu programda birbirinden ilginç, komik ve sosyal medyada tıklanma rekoru kıran videolar ekrana geliyor. İzlemesi keyifli ve bol bol güleceğiniz videoları hem izleyip hem de bilmediğiniz şeyleri öğrenmek isterseniz bu programı kaçırmayın...</desc>
+    <category lang="tr">Eğlence</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216141500 +0400" stop="20261216163000 +0400">
+    <title lang="tr">Canım Annem</title>
+    <desc lang="tr">Zeynep, tehlikeli bir kalp rahatsızlığı olan güzeller güzeli bir kızdır. Hastalığı yüzünden annesi Cemre'nin bir araba kazasında öldüğünü ona söylemezler. Bunun yerine babası Murat, Zeynep kalp ameliyatı olacak yaşa gelene kadar, annesi Cemre’nin yerine geçecek bir benzerini tutar.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216163000 +0400" stop="20261216174500 +0400">
+    <title lang="tr">Yazgı</title>
+    <desc lang="tr">Yıllar önce Trabzon'da bir doğumhanede aynı saatlerde doğum yapan iki kadın... Biri Kerime, diğeri Ayfer... Yusuf kızının olacağını öğrendiği günden itibaren korkunç planını devreye sokar. Ayfer'in oğlu ile Kerime'nin kızı, Yusuf'un ihtirasları yüzünden gerçek annelerinden koparılıp değiştirilir. 
+
+Trabzon'da doğan Dünya bebek çok güzel bir avukat, Umut bebek ise başarılı ve yakışıklı bir mimar olur. Kader onları doğdukları gün bir araya getirir. Kader onları birbirlerinin ailelerine teslim eder.  
+
+Yıllar sonra tekrar bir araya gelirler. Şimdi bütün sırların çözülme zamanı... Çünkü hiçbir sır baki değil, mutlaka çözülür.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216174500 +0400" stop="20261216190000 +0400">
+    <title lang="tr">Çarkıfelek</title>
+    <desc lang="tr">Büyük sürprizler ve ödülleri ile eğlence dolu anlar yaşatan Çarkıfelek, Cem Davran'ın sunumuyla ekrana geliyor.</desc>
+    <category lang="tr">Yarışma</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216190000 +0400" stop="20261216210000 +0400">
+    <title lang="tr">Bizimkiler</title>
+    <desc lang="tr">Bir apartmanda oturan, yöneticisinden kapıcısına kadar, yedi farklı ailenin gündelik yaşamı ve birbirleriyle ilişkileri komik bir dille aktarılıyor. Aksi yönetici Sabri Bey, kurnaz kapıcı Cafer, sarhoş Cemil, Şair Cenap, iş adamı Şükrü Bey, doktor Türkan ve Alman Ulviye... Bu apartmanda kavga, didişme ve komedi eksik olmuyor.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
+  <programme channel="TV85.tr" start="20261216210000 +0400" stop="20261217011500 +0400">
+    <title lang="tr">Kırmızı Oda</title>
+    <desc lang="tr">Dizide, gerçek hayattan alınmış birbirinden farklı karakterlerin yaşadığı hikayeler anlatılıyor.</desc>
+    <category lang="tr">Dizi</category>
+  </programme>
   <channel id="TV4.tr">
     <display-name>TV 4</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/37/2118109050615eb9542c_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202505/20250514/37/2118109050615eb9542c_op_0_XL.webp" />
   </channel>
+  <programme channel="TV4.tr" start="20261216010000 +0400" stop="20261216013000 +0400">
+    <title lang="tr">Bil Bilebilirsen</title>
+    <desc lang="tr">Bil Bilebilirsen, TV4 ekranlarında izleyicilerle buluşan bilgilendirici, eğlenceli ve kazandıran bir yarışma programı. Hafta sonlarınıza aksiyon ve neşe katıyor. Samimi sunumu ve enerjik anlatımıyla Can Yıldız, izleyicilere bilgi dolu ve keyifli bir yarışma deneyimi sunuyor.</desc>
+    <category lang="tr">Yarışma</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216013000 +0400" stop="20261216033000 +0400">
+    <title lang="tr">Oyun Bitti</title>
+    <desc lang="tr">Bir barda şarkıcılık yapan genç bir kadın ile kendisini mühendis olarak tanıtan bir adam arasında romantik bir ilişki başlar. Ancak her iki tarafın da sakladığı gerçekler ortaya çıkmaya başladıkça, kurdukları hayaller ve güven duygusu ciddi bir sınavdan geçer.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216033000 +0400" stop="20261216040000 +0400">
+    <title lang="tr">Metrekare</title>
+    <desc lang="tr">Dekorasyon ve mimari programı, evinizi daha estetik, işlevsel ve huzurlu hâle getirmenin yollarını ekrana taşıyor. Duvar renklerinden eşya yerleşimine, küçük dokunuşlarla büyük değişimlere kadar her konu, uzman önerileri ve ilham veren örneklerle izleyiciye aktarılıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216040000 +0400" stop="20261216043000 +0400">
+    <title lang="tr">Tarihi Rotalar</title>
+    <desc lang="tr">Ömer Kokal, Anadolu'nun tarihî ve kültürel zenginliklerini efsaneler, söylenceler ve rivayetlerle harmanlayarak izleyiciye keşif dolu bir yolculuk sunuyor. Tarihi Rotalar, kadim medeniyetlerin izlerini sürerken, gizli hikâyeleri ve kuşaktan kuşağa aktarılan anlatıları gün yüzüne çıkarıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216043000 +0400" stop="20261216054500 +0400">
+    <title lang="tr">Bulunmaz Uşak</title>
+    <desc lang="tr">Film, zengin bir kadınla evlenerek milyoner olmayı hayal eden Ali'nin hikayesini anlatır. Hüdayi Bey'in uşağı olan Ali, onu İsviçre'ye gönderdikten sonra kendisini "fabrikatör" olarak tanıtır ve servet sahibi bir eş bulmaya çalışır. Ancak Aylin'in ailesi iflasın eşiğindedir ve Ali, gönlünü kaptırdığı Aysel ile karmaşık bir duruma düşer.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216054500 +0400" stop="20261216071500 +0400">
+    <title lang="tr">Cevap Soruda</title>
+    <desc lang="tr">Yüzde yüz Türk formatlı bilgi yarışması Cevap Soruda, eğlence ve bilgiyi bir araya getiriyor. Farklı kategorilerde soruların yer aldığı yarışmada yarışmacılar bilgilerini test ederken izleyiciler de keyifli anlar yaşıyor. Program, tempolu yapısıyla ekran başında heyecan dolu dakikalar sunuyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216071500 +0400" stop="20261216073000 +0400">
+    <title lang="tr">Kolay Mı Sandın</title>
+    <desc lang="tr">Tuğba Akıncı, her gün farklı bir mesleğin perde arkasına giriyor, işin inceliklerini öğreniyor ve bizzat deneyimliyor. Kolay gibi görünen işlerin ne kadar emek ve beceri gerektirdiğini gösteren program, sürpriz anlar, eğlenceli denemeler ve bol kahkaha ile izleyicileri ekran başına çekiyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216073000 +0400" stop="20261216074500 +0400">
+    <title lang="tr">Ne Yapmalı</title>
+    <desc lang="tr">zleyicilerin karşılaştığı günlük sorunlara yaratıcı ve pratik çözümler sunan bir infotainment programı. Uzman konuklar ve interaktif bölümlerle hayatı kolaylaştıran öneriler paylaşılırken, izleyiciler hem eğleniyor hem de günlük yaşamlarında uygulayabilecekleri bilgiler ediniyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216074500 +0400" stop="20261216080000 +0400">
+    <title lang="tr">Mutlu Kahvaltılar</title>
+    <desc lang="tr">Mutlu Kahvaltılar, Türev Uludağ'ın sunumuyla ekranlara gelen bir programdır. Dünya mutfağından kahvaltı örnekleri, ev yapımı reçel tarifleri ve geleneksel kahvaltılıklar izleyiciye sunulur. Program, tariflerin yanı sıra kahvaltı kültürünün tarihçesini ve farklı coğrafyalardaki çeşitliliğini de aktarır.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216080000 +0400" stop="20261216081500 +0400">
+    <title lang="tr">Ataman'la Devri Alem</title>
+    <desc lang="tr">Dünyanın farklı köşelerine uzanan keşif dolu bir yolculuğa davet ediyor. Şehirlerin ruhu, yerel kültürler, gelenekler, lezzetler ve insan hikâyeleri samimi bir anlatımla ekrana taşınıyor. Program, izleyicilere sadece gezilecek yerleri değil, o coğrafyaların yaşam tarzını tanıtmayı amaçlıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216081500 +0400" stop="20261216090000 +0400">
+    <title lang="tr">Tarihi Rotalar</title>
+    <desc lang="tr">Ömer Kokal, Anadolu'nun tarihî ve kültürel zenginliklerini efsaneler, söylenceler ve rivayetlerle harmanlayarak izleyiciye keşif dolu bir yolculuk sunuyor. Tarihi Rotalar, kadim medeniyetlerin izlerini sürerken, gizli hikâyeleri ve kuşaktan kuşağa aktarılan anlatıları gün yüzüne çıkarıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216090000 +0400" stop="20261216100000 +0400">
+    <title lang="tr">Süper Kumbara</title>
+    <desc lang="tr">Süper Kumbara, çocukların merak ettiği konuları eğlenceli ve anlaşılır bir dille ekrana taşıyor. Bilim, sanat, teknoloji ve günlük yaşam gibi çeşitli alanlarda içerikler sunan program, hem öğretici hem de keyifli bir infotainment deneyimi sağlıyor. Dinamik sunumuyla çocukların öğrenirken eğlenmesini sağlıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216100000 +0400" stop="20261216104500 +0400">
+    <title lang="tr">Şeflerin Mutfağı</title>
+    <desc lang="tr">Usta şeflerin maharetli ellerinde hayat bulan eşsiz tatlar, özenli sunumlarla izleyiciye ulaşıyor. "Şeflerin Mutfağı", şeflerin başarı dolu kariyer öykülerini, mutfaktaki disiplinlerini ve paylaştıkları özel tarifleriyle hem ilham veriyor hem de lezzet dolu bir gastronomi yolculuğuna davet ediyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216104500 +0400" stop="20261216123000 +0400">
+    <title lang="tr">Ölmüş Bir Kadının Mektupları</title>
+    <desc lang="tr">Bir kadının ölümünden sonra ortaya çıkan mektuplar, geçmişin sırlarını gün yüzüne çıkarıyor. Ölmüş Bir Kadının Mektupları, aşk, ihanet ve pişmanlık temaları etrafında şekillenen dramatik olayları anlatıyor. Karakterler mektuplarla yüzleşirken, gizem ve duygusallık film boyunca izleyiciyi ekrana bağlıyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216123000 +0400" stop="20261216124500 +0400">
+    <title lang="tr">Mutlu Kahvaltılar</title>
+    <desc lang="tr">Mutlu Kahvaltılar, Türev Uludağ'ın sunumuyla ekranlara gelen bir programdır. Dünya mutfağından kahvaltı örnekleri, ev yapımı reçel tarifleri ve geleneksel kahvaltılıklar izleyiciye sunulur. Program, tariflerin yanı sıra kahvaltı kültürünün tarihçesini ve farklı coğrafyalardaki çeşitliliğini de aktarır.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216124500 +0400" stop="20261216130000 +0400">
+    <title lang="tr">Kolay Mı Sandın</title>
+    <desc lang="tr">Tuğba Akıncı, her gün farklı bir mesleğin perde arkasına giriyor, işin inceliklerini öğreniyor ve bizzat deneyimliyor. Kolay gibi görünen işlerin ne kadar emek ve beceri gerektirdiğini gösteren program, sürpriz anlar, eğlenceli denemeler ve bol kahkaha ile izleyicileri ekran başına çekiyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216130000 +0400" stop="20261216144500 +0400">
+    <title lang="tr">Oyun Bitti</title>
+    <desc lang="tr">Bir barda şarkıcılık yapan genç bir kadın ile kendisini mühendis olarak tanıtan bir adam arasında romantik bir ilişki başlar. Ancak her iki tarafın da sakladığı gerçekler ortaya çıkmaya başladıkça, kurdukları hayaller ve güven duygusu ciddi bir sınavdan geçer.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216144500 +0400" stop="20261216163000 +0400">
+    <title lang="tr">Sokaklardan Bir Kız</title>
+    <desc lang="tr">1974 yapımı "Sokaklardan Bir Kız", Orçun Sonat ve Hülya Koçyiğit'in unutulmaz performanslarıyla izleyici karşısına çıkıyor. Film, zorlu sokaklarda yaşam mücadelesi veren genç bir kızın hayatta kalma öyküsünü konu alıyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216163000 +0400" stop="20261216171500 +0400">
+    <title lang="tr">Gezmek Olsun</title>
+    <desc lang="tr">İzleyicileri Türkiye ve dünyanın farklı köşelerine taşıyarak keşif dolu bir yolculuk sunuyor. Programda tarihi mekanlar, doğal güzellikler, kültürel etkinlikler ve lezzet durakları gösteriliyor. Sunucunun anlatımıyla izleyiciler hem bilgilendiriliyor hem de seyahat motivasyonu kazanıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216171500 +0400" stop="20261216190000 +0400">
+    <title lang="tr">Kızım Ve Ben</title>
+    <desc lang="tr">Hayatın zorluklarıyla tek başına mücadele eden Reyhan, kızı için her türlü fedakârlığı göze alır. Anne ve kız arasındaki sevgi bağı, karşılarına çıkan engellerle daha da güçlenirken duygusal bir yaşam mücadelesi ekrana taşınır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216190000 +0400" stop="20261216210000 +0400">
+    <title lang="tr">Namus</title>
+    <desc lang="tr">Toplumsal değerler ve aile baskısı arasında sıkışan bir hayatın hikâyesi, onur ve vicdan çatışmasını merkeze alır. Güçlü duygularla örülü bu dram, insanların verdikleri zor kararların sonuçlarını etkileyici bir dille anlatır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216210000 +0400" stop="20261216230000 +0400">
+    <title lang="tr">Sokaklardan Bir Kız</title>
+    <desc lang="tr">1974 yapımı "Sokaklardan Bir Kız", Orçun Sonat ve Hülya Koçyiğit'in unutulmaz performanslarıyla izleyici karşısına çıkıyor. Film, zorlu sokaklarda yaşam mücadelesi veren genç bir kızın hayatta kalma öyküsünü konu alıyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261216230000 +0400" stop="20261217004500 +0400">
+    <title lang="tr">Kızım Ve Ben</title>
+    <desc lang="tr">Hayatın zorluklarıyla tek başına mücadele eden Reyhan, kızı için her türlü fedakârlığı göze alır. Anne ve kız arasındaki sevgi bağı, karşılarına çıkan engellerle daha da güçlenirken duygusal bir yaşam mücadelesi ekrana taşınır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme channel="TV4.tr" start="20261217004500 +0400" stop="20261217010000 +0400">
+    <title lang="tr">Ataman'la Devri Alem</title>
+    <desc lang="tr">Dünyanın farklı köşelerine uzanan keşif dolu bir yolculuğa davet ediyor. Şehirlerin ruhu, yerel kültürler, gelenekler, lezzetler ve insan hikâyeleri samimi bir anlatımla ekrana taşınıyor. Program, izleyicilere sadece gezilecek yerleri değil, o coğrafyaların yaşam tarzını tanıtmayı amaçlıyor.</desc>
+    <category lang="tr">Magazin</category>
+  </programme>
   <channel id="CNNTURK.tr">
     <display-name>CNN TÜRK</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/60/0924025077665eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/60/0924025077665eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="CNNTURK.tr" start="20261216013000 +0400" stop="20261216015700 +0400">
     <title lang="tr">Ne Oluyor?</title>
@@ -1078,7 +1710,7 @@ Dünyada ve Türkiye'de olup biten tüm gelişmeler Ana Haber'de izleyicilere su
   </programme>
   <channel id="NTV.tr">
     <display-name>NTV</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202612/20261202/57/201953351728e87fbbce_op_0_XL.png" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202612/20261202/57/201953351728e87fbbce_op_0_XL.png" />
   </channel>
   <programme channel="NTV.tr" start="20261216010000 +0400" stop="20261216015000 +0400">
     <title lang="tr">Bugün Yarın</title>
@@ -1484,7 +2116,7 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
   </programme>
   <channel id="HABERTURK.tr">
     <display-name>HABERTÜRK</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/27/0935195248285eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/27/0935195248285eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="HABERTURK.tr" start="20261216020000 +0400" stop="20261216023000 +0400">
     <title lang="tr">Haber Bülteni</title>
@@ -1584,7 +2216,7 @@ Zülfikar Ali Aydın, doğru haberin ve bilginin değerini bilerek, her gün do�
   </programme>
   <channel id="AHABER.tr">
     <display-name>A HABER</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/78/0910272687595eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/78/0910272687595eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="AHABER.tr" start="20261216030000 +0400" stop="20261216040000 +0400">
     <title lang="tr">A Haber Gece</title>
@@ -1695,7 +2327,7 @@ Zülfikar Ali Aydın, doğru haberin ve bilginin değerini bilerek, her gün do�
   </programme>
   <channel id="TRTSPOR.tr">
     <display-name>TRT SPOR</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/64/1023220948135eb9b42e_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/64/1023220948135eb9b42e_op_0_XL.webp" />
   </channel>
   <programme channel="TRTSPOR.tr" start="20261216020000 +0400" stop="20261216030000 +0400">
     <title lang="tr">Spor Artı</title>
@@ -1815,7 +2447,7 @@ Son dakika haberler, sıcak gelişmeler, röportajlar ve günün ön plana çık
   </programme>
   <channel id="ASPOR.tr">
     <display-name>A SPOR</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/97/0913405847615eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/97/0913405847615eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="ASPOR.tr" start="20261216030000 +0400" stop="20261216040000 +0400">
     <title lang="tr">Avrupa'da Türk Takımları</title>
@@ -1878,7 +2510,7 @@ Son dakika haberler, sıcak gelişmeler, röportajlar ve günün ön plana çık
   </programme>
   <channel id="TRTBELGESEL.tr">
     <display-name>TRT BELGESEL</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202510/20251030/80/0911523523045eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202510/20251030/80/0911523523045eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="TRTBELGESEL.tr" start="20261216014500 +0400" stop="20261216021500 +0400">
     <title lang="tr">Aile Sofrası</title>
@@ -2063,7 +2695,7 @@ Son dakika haberler, sıcak gelişmeler, röportajlar ve günün ön plana çık
   </programme>
   <channel id="CARTOONNETWORK.tr">
     <display-name>CARTOON NETWORK</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/15/0921355543825eb9b42e_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/15/0921355543825eb9b42e_op_0_XL.webp" />
   </channel>
   <programme channel="CARTOONNETWORK.tr" start="20261216011000 +0400" stop="20261216012000 +0400">
     <title lang="tr">Keçi Kız</title>
@@ -2617,7 +3249,7 @@ Son dakika haberler, sıcak gelişmeler, röportajlar ve günün ön plana çık
   </programme>
   <channel id="TRTCOCUK.tr">
     <display-name>TRT ÇOCUK</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/92/1018103992555eb8f42a_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/92/1018103992555eb8f42a_op_0_XL.webp" />
   </channel>
   <programme channel="TRTCOCUK.tr" start="20261216011500 +0400" stop="20261216013500 +0400">
     <title lang="tr">Maysa ve Bulut</title>
@@ -2972,7 +3604,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   </programme>
   <channel id="MINIKAGO.tr">
     <display-name>MİNİKA GO</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/44/0939270193905eb9b42e_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/44/0939270193905eb9b42e_op_0_XL.webp" />
   </channel>
   <programme channel="MINIKAGO.tr" start="20261216010000 +0400" stop="20261216010700 +0400">
     <title lang="tr">Oscar Çöllerde</title>
@@ -3542,7 +4174,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   </programme>
   <channel id="TRTWorld.tr">
     <display-name>TRT World</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/77/1024521270725eb88428_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/77/1024521270725eb88428_op_0_XL.webp" />
   </channel>
   <programme channel="TRTWorld.tr" start="20261216010000 +0400" stop="20261216013000 +0400">
     <title lang="tr">News - London</title>
@@ -3776,7 +4408,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   </programme>
   <channel id="TRTMUZIK.tr">
     <display-name>TRT MÜZİK</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/97/1021361684625eb9542c_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/97/1021361684625eb9542c_op_0_XL.webp" />
   </channel>
   <programme channel="TRTMUZIK.tr" start="20261216010000 +0400" stop="20261216014500 +0400">
     <title lang="tr">Mazhar Alanson İle Kimler Kimler</title>
@@ -3900,7 +4532,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   </programme>
   <programme channel="TRTMUZIK.tr" start="20261216193000 +0400" stop="20261216200000 +0400">
     <title lang="tr">Âşığın Sözü</title>
-    <desc lang="tr">Anadolu'nun köklü ozanlık geleneğini yaşatan son temsilcilerinin kendi şehirlerinde ziyaret edildiği programda, âşıkların hayat felsefeleri ve sanatları atışma gibi geleneksel formlarla kayıt altına alınıyor.</desc>
+    <desc lang="tr">Anadolu'nun köklü ozanlık geleneğini yaşatan son temsilcilerinin kendi şehirlerinde ziyaret edildiği programda, âşıkların hayat felsefeleri ve sanatları, atışma gibi geleneksel formlarla kayıt altına alınıyor.</desc>
     <category lang="tr">Müzik</category>
   </programme>
   <programme channel="TRTMUZIK.tr" start="20261216200000 +0400" stop="20261216210000 +0400">
@@ -3921,7 +4553,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   <programme channel="TRTMUZIK.tr" start="20261216233000 +0400" stop="20261217001500 +0400">
     <title lang="tr">Irmak Arıcı İle Dünden Bugüne</title>
     <desc lang="tr">Irmak Arıcı'nın sunumuyla hazırlanan programda, 1950'den günümüze değişen müzik kültürü üzerine sohbet ediliyor. Irmak Arıcı, konuk sanatçılarla birlikte belli bir dönemde popülerleşmiş şarkıları yeniden yorumluyor.</desc>
-    <category lang="tr">Müzik</category>
+    <category lang="tr">Diğer</category>
   </programme>
   <programme channel="TRTMUZIK.tr" start="20261217001500 +0400" stop="20261217010000 +0400">
     <title lang="tr">Seyir Hâli</title>
@@ -3930,7 +4562,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   </programme>
   <channel id="TRTTURK.tr">
     <display-name>TRT TÜRK</display-name>
-    <icon src="https://ankottvsc02.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/4/1024005375155eb78424_op_0_XL.webp" />
+    <icon src="https://gbzottvsc12.tvplus.com.tr:33207/CPS/images/universal/film/logo/202506/20250623/4/1024005375155eb78424_op_0_XL.webp" />
   </channel>
   <programme channel="TRTTURK.tr" start="20261216013000 +0400" stop="20261216023000 +0400">
     <title lang="tr">Hayat Almanya</title>
@@ -4017,13 +4649,12 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
     <category lang="tr">Yaşam</category>
   </programme>
   <programme channel="TRTTURK.tr" start="20261216131000 +0400" stop="20261216132000 +0400">
-    <title lang="tr">Tarifsiz Lezzetler</title>
-    <desc lang="tr">Tarifsiz Lezzetler'de farklı yörelerden gelen şefler, kendi mutfaklarının en özel lezzetlerini hazırlıyor. Anadolu'nun dört bir yanından muhteşem tarifler, ustaların el lezzetiyle TRT Türk ekranına geliyor.</desc>
+    <title lang="tr">Mikrofon Senin Sırbistan</title>
+    <desc lang="tr">Yurt dışında yaşayan Türk vatandaşlarının hikâyelerini ve memleket özlemlerini konu alan bir sokak röportajı ve kültür programı ekrana geliyor.</desc>
     <category lang="tr">Yaşam</category>
   </programme>
   <programme channel="TRTTURK.tr" start="20261216132000 +0400" stop="20261216133000 +0400">
-    <title lang="tr">Mikrofon Senin Kosova</title>
-    <desc lang="tr">Mikrofon Senin Kosova'da soydaşlarımıza mikrofon uzatıyor, sokakta çarşıda ve meydanlarda yapılan eğlenceli röportajlarla Kosova'daki yaşamı, kültürü ve Türkiye sevgisini sıcak bir dille dinliyoruz.</desc>
+    <title lang="tr">Balkan Sözlüğü</title>
     <category lang="tr">Yaşam</category>
   </programme>
   <programme channel="TRTTURK.tr" start="20261216133000 +0400" stop="20261216140000 +0400">
@@ -4036,15 +4667,15 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
     <desc lang="tr">Sağlıklı yaşam, hastalıklardan korunma, doğru beslenme ve uzman görüşleriyle sağlığınızı korumaya yönelik bilgiler hafta içi her gün TRT Türk ekranlarına geliyor.</desc>
     <category lang="tr">Yaşam</category>
   </programme>
-  <programme channel="TRTTURK.tr" start="20261216150000 +0400" stop="20261216155000 +0400">
+  <programme channel="TRTTURK.tr" start="20261216150000 +0400" stop="20261216154500 +0400">
     <title lang="tr">Öğle Ana Haber</title>
     <desc lang="tr">Gün ortasında Türkiye ve dünya gündemine tarafsız bir bakış Öğle Ana Haber'de...</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme channel="TRTTURK.tr" start="20261216155000 +0400" stop="20261216160000 +0400">
-    <title lang="tr">Mikrofon Senin Sırbistan</title>
-    <desc lang="tr">Yurt dışında yaşayan Türk vatandaşlarının hikâyelerini ve memleket özlemlerini konu alan bir sokak röportajı ve kültür programı ekrana geliyor.</desc>
-    <category lang="tr">Yaşam</category>
+  <programme channel="TRTTURK.tr" start="20261216154500 +0400" stop="20261216160000 +0400">
+    <title lang="tr">Dost Yüzler</title>
+    <desc lang="tr">Dost Yüzler bir belgesel serisidir. Tarih, kültür, sanat, edebiyat ve fikir dünyasının öne çıkan isimlerin biyografilerini ve tecrübelerini izleyicilere sunar. Edebiyat ve fikir dünyasından farklı konularda ve farklı alanlarda uzmanlaşmış kişilere odaklanarak izleyicilere ilham verici hikayeler anlatmaktadır. Her bölümde, farklı isimlerin hayatlarından kesitler ve onların eserleri hakkında detaylı bilgiler paylaşılmaktadır.</desc>
+    <category lang="tr">Belgesel</category>
   </programme>
   <programme channel="TRTTURK.tr" start="20261216160000 +0400" stop="20261216163000 +0400">
     <title lang="tr">Misafir Kapıda</title>
@@ -4072,8 +4703,7 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
     <category lang="tr">Haber</category>
   </programme>
   <programme channel="TRTTURK.tr" start="20261216194500 +0400" stop="20261216200000 +0400">
-    <title lang="tr">Mikrofon Senin Yunanistan</title>
-    <desc lang="tr">Yurt dışında yaşayan Türk vatandaşlarının hikâyelerini ve memleket özlemlerini konu alan bir sokak röportajı ve kültür programı ekrana geliyor.</desc>
+    <title lang="tr">Mikrofon Senin Karadağ</title>
     <category lang="tr">Yaşam</category>
   </programme>
   <programme channel="TRTTURK.tr" start="20261216200000 +0400" stop="20261216203000 +0400">
